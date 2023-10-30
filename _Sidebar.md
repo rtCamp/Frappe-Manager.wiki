@@ -1,5 +1,4 @@
 # [ :hash: Frappe Manager](https://github.com/rtCamp/frappe-manager/wiki)
-> ### [ :sunrise_over_mountains: Home ](https://github.com/rtCamp/Frappe-Manager/wiki)
 
 > ### [:computer: Architecture ](https://github.com/rtCamp/Frappe-Manager/wiki/Architecture)
 >> - [Python package](https://github.com/rtCamp/Frappe-Manager/wiki/Architecture#frappe-manager-python-package)
