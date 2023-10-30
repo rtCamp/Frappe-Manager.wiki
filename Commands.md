@@ -102,7 +102,9 @@ fm create example --frappe-branch develop
 ```
 
 _create example.localhost site with frappe, erpnext and hrms, version -> version-15_
+```bash
 fm create example --apps erpnext:version-15 --apps hrms:version-15
+```
 
 ## `fm delete`
 
