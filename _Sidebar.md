@@ -1,7 +1,7 @@
 # [ :hash: Frappe Manager](https://github.com/rtCamp/frappe-manager/wiki)
 > ### [ :sunrise_over_mountains: Home ](https://github.com/rtCamp/Frappe-Manager/wiki)
 
-> ### [:computer: Architecture ](https://github.com/rtCamp/obo/wiki/Back-end)
+> ### [:computer: Architecture ](https://github.com/rtCamp/Frappe-Manager/wiki/Architecture)
 >> - [Python package](https://github.com/rtCamp/Frappe-Manager/wiki/Architecture#frappe-manager-python-package)
 >> - [Docker compose project](https://github.com/rtCamp/Frappe-Manager/wiki/Architecture#docker-compose-project)
 >> - [Exposed Ports](https://github.com/rtCamp/Frappe-Manager/wiki/Architecture#exposed-ports)
