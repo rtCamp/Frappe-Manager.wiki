@@ -1,4 +1,4 @@
-Frappe-Manager (frappe-manager) is a tool that simplifies the process of creating and managing development environments for Frappe-based apps.
+Frappe Manager (frappe-manager) is a tool that simplifies the process of creating and managing development environments for Frappe-based apps.
 
 - If you have created site named `frontend` then it's url will be http://frontend.localhost.
 - `frappe-manager` overrides the `bench` command provided by Frappe. It adds functionality to automatically restart the Bench development server on each invocation of the `bench` command within the Bench environment.
