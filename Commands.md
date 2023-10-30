@@ -171,6 +171,7 @@ $ fm list [OPTIONS]
 * `--help`: Show this message and exit.
 
 **Examples**:
+
 _List all available sites_
 ```bash
 fm list
@@ -227,6 +228,7 @@ $ fm shell [OPTIONS] SITENAME
 * `--help`: Show this message and exit.
 
 **Examples**:
+
 _Spawn shell for site example, `frappe` user, service `frappe`__
 ```bash
 fm shell example
@@ -258,6 +260,7 @@ $ fm start [OPTIONS] SITENAME
 * `--help`: Show this message and exit.
 
 **Examples**:
+
 _Start site example_
 ```bash
 fm start example
@@ -281,6 +284,7 @@ $ fm stop [OPTIONS] SITENAME
 * `--help`: Show this message and exit.
 
 **Examples**:
+
 _Stop site example_
 ```bash
 fm stop example
