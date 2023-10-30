@@ -90,6 +90,7 @@ $ fm create [OPTIONS] SITENAME
 * `--help`: Show this message and exit.
 
 **Examples**:
+
 _create example.localhost site with only frappe, version -> version-15_
 ```bash
 fm create example
