@@ -1,12 +1,12 @@
 # [ :hash: Frappe Manager](https://github.com/rtCamp/frappe-manager/wiki)
->> ### [ :sunrise_over_mountains: Home ](https://github.com/rtCamp/Frappe-Manager/wiki)
+> ### [ :sunrise_over_mountains: Home ](https://github.com/rtCamp/Frappe-Manager/wiki)
 
->> ### [:computer: Architecture ](https://github.com/rtCamp/obo/wiki/Back-end)
+> ### [:computer: Architecture ](https://github.com/rtCamp/obo/wiki/Back-end)
 >> - [Python package](https://github.com/rtCamp/Frappe-Manager/wiki/Architecture#frappe-manager-python-package)
 >> - [Docker compose project](https://github.com/rtCamp/Frappe-Manager/wiki/Architecture#docker-compose-project)
 >> - [Exposed Ports](https://github.com/rtCamp/Frappe-Manager/wiki/Architecture#exposed-ports)
 
->> ### [ :arrow_forward: Commands](https://github.com/rtCamp/Frappe-Manager/wiki/Commands)
+> ### [ :arrow_forward: Commands](https://github.com/rtCamp/Frappe-Manager/wiki/Commands)
 >> - [create](https://github.com/rtCamp/Frappe-Manager/wiki/Commands#fm-create)
 >> - [delete](https://github.com/rtCamp/Frappe-Manager/wiki/Commands#fm-delete)
 >> - [code](https://github.com/rtCamp/Frappe-Manager/wiki/Commands#fm-code)
@@ -16,4 +16,5 @@
 >> - [shell](https://github.com/rtCamp/Frappe-Manager/wiki/Commands#fm-shell)
 >> - [start](https://github.com/rtCamp/Frappe-Manager/wiki/Commands#fm-start)
 >> - [stop](https://github.com/rtCamp/Frappe-Manager/wiki/Commands#fm-stop)
->> ### [:beach_umbrella: FAQ](https://github.com/rtCamp/Frappe-Manager/wiki/FAQ)
+
+> ### [:beach_umbrella: FAQ](https://github.com/rtCamp/Frappe-Manager/wiki/FAQ)
