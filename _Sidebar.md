@@ -1,4 +1,4 @@
-# [Frappe Manager](https://github.com/rtCamp/frappe-manager/wiki)
+# [ :hash: Frappe Manager](https://github.com/rtCamp/frappe-manager/wiki)
 >> ### [ :sunrise_over_mountains: Home ](https://github.com/rtCamp/Frappe-Manager/wiki)
 
 >> ### [:computer: Architecture ](https://github.com/rtCamp/obo/wiki/Back-end)
