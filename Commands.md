@@ -1,5 +1,4 @@
 We provides these commands as main interface to interact with this project via `fm` cli
-
 ## `fm`
 
 FrappeManager for creating frappe development environments.
@@ -52,15 +51,16 @@ $ fm code [OPTIONS] SITENAME
 * `--help`: Show this message and exit.
 
 **Examples**:
-#### Open the site `example` in VSCode
+
+_Open the site `example` in VSCode_
 ```bash
 fm code example
 ```
-#### Open the site `example` with force start
+_Open the site `example` with force start_
 ```bash
 fm code example -f
 ```
-#### add more extension other than default 
+_add more extension other than default_
 ```bash
 fm code example -e vscodevim.vim
 ```
@@ -90,20 +90,18 @@ $ fm create [OPTIONS] SITENAME
 * `--help`: Show this message and exit.
 
 **Examples**:
-
-```console
-# Install frappe
-$ fm create example
-
-# Install frappe
-$ fm create example --frappe-branch version-15-beta
-
-# Install frappe, erpnext and hrms
-$ fm create example --apps erpnext:version-14 --apps hrms:version-14
-
-# Install frappe, erpnext and hrms
-$ fm create example --frappe-branch version-15-beta --apps erpnext:version-15-beta --apps hrms:version-15-beta
+_create example.localhost site with only frappe, version -> version-15_
+```bash
+fm create example
 ```
+
+_create example.localhost site with only frappe, version -> develop_
+```bash
+fm create example --frappe-branch develop
+```
+
+_create example.localhost site with frappe, erpnext and hrms, version -> version-15_
+fm create example --apps erpnext:version-15 --apps hrms:version-15
 
 ## `fm delete`
 
@@ -124,7 +122,8 @@ $ fm delete [OPTIONS] SITENAME
 * `--help`: Show this message and exit.
 
 **Examples**:
-#### delete a site named example
+
+_delete a site named example_
 ```bash
 fm delete example
 ```
@@ -148,10 +147,12 @@ $ fm info [OPTIONS] SITENAME
 * `--help`: Show this message and exit.
 
 **Examples**:
-#### Show information about the site named **example**
+
+_Show information about the site named **example**_
 ```bash
 fm info example
 ```
+
 ## `fm list`
 
 Lists all of the available sites. 
@@ -167,7 +168,7 @@ $ fm list [OPTIONS]
 * `--help`: Show this message and exit.
 
 **Examples**:
-#### List all available sites
+_List all available sites_
 ```bash
 fm list
 ```
@@ -192,11 +193,13 @@ $ fm logs [OPTIONS] SITENAME
 * `--help`: Show this message and exit.
 
 **Examples**:
-#### site example show logs of frappe container
+
+_site example show logs of frappe container_
 ```bash
 fm logs example 
 ```
-### site example show logs of nginx container and follow
+
+_site example show logs of nginx container and follow_
 ```bash
 fm logs example --follow
 ```
@@ -221,20 +224,20 @@ $ fm shell [OPTIONS] SITENAME
 * `--help`: Show this message and exit.
 
 **Examples**:
-#### Spawn shell for site example, `frappe` user, service `frappe`
+_Spawn shell for site example, `frappe` user, service `frappe`__
 ```bash
 fm shell example
 ```
-#### Spawn shell for site example, `root` user, service `frappe`
+_Spawn shell for site example, `root` user, service `frappe`__
 ```bash
 fm shell example --user root
 ```
-#### Spawn shell for site example, `root` user, service `nginx`
+_Spawn shell for site example, `root` user, service `nginx`__
 ```bash
 fm shell example --service nginx --user root
 ```
 ## `fm start`
-
+    
 Start a site. 
 
 **Usage**:
@@ -252,7 +255,7 @@ $ fm start [OPTIONS] SITENAME
 * `--help`: Show this message and exit.
 
 **Examples**:
-#### Start site example
+_Start site example_
 ```bash
 fm start example
 ```
@@ -275,7 +278,7 @@ $ fm stop [OPTIONS] SITENAME
 * `--help`: Show this message and exit.
 
 **Examples**:
-#### Stop site example
+_Stop site example_
 ```bash
 fm stop example
 ```
