@@ -20,14 +20,14 @@ $ fm [OPTIONS] COMMAND [ARGS]...
 
 **Commands**:
 
-* [`create`](https://github.com/rtCamp/Frappe-Manager/wiki/create.md): Create a new site.
-* [`delete`](https://github.com/rtCamp/Frappe-Manager/wiki/delete.md): Delete a site.
-* [`code`](https://github.com/rtCamp/Frappe-Manager/wiki/code.md): Open site in vscode.
-* [`list`](https://github.com/rtCamp/Frappe-Manager/wiki/list.md): Lists all of the available sites.
-* [`info`](https://github.com/rtCamp/Frappe-Manager/wiki/info.md): Shows information about given site.
-* [`logs`](https://github.com/rtCamp/Frappe-Manager/wiki/logs.md): Show logs for the given site.
-* [`shell`](https://github.com/rtCamp/Frappe-Manager/wiki/shell.md): Open shell for the give site.
-* [`start`](https://github.com/rtCamp/Frappe-Manager/wiki/start.md): Start a site.
-* [`stop`](https://github.com/rtCamp/Frappe-Manager/wiki/stop.md): Stop a site.
+* [`create`](https://github.com/rtCamp/Frappe-Manager/wiki/create): Create a new site.
+* [`delete`](https://github.com/rtCamp/Frappe-Manager/wiki/delete): Delete a site.
+* [`code`](https://github.com/rtCamp/Frappe-Manager/wiki/code): Open site in vscode.
+* [`list`](https://github.com/rtCamp/Frappe-Manager/wiki/list): Lists all of the available sites.
+* [`info`](https://github.com/rtCamp/Frappe-Manager/wiki/info): Shows information about given site.
+* [`logs`](https://github.com/rtCamp/Frappe-Manager/wiki/logs): Show logs for the given site.
+* [`shell`](https://github.com/rtCamp/Frappe-Manager/wiki/shell): Open shell for the give site.
+* [`start`](https://github.com/rtCamp/Frappe-Manager/wiki/start): Start a site.
+* [`stop`](https://github.com/rtCamp/Frappe-Manager/wiki/stop): Stop a site.
 
 
