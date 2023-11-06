@@ -33,3 +33,5 @@ _add more extension other than default_
 ```bash
 fm code example -e vscodevim.vim
 ```
+**Reference**:
+- https://github.com/rtCamp/Frappe-Manager/issues/9
