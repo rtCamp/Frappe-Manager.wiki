@@ -26,7 +26,7 @@ The Docker Compose project includes the following services:
 
 - **Nginx (custom build)**:
   - Extends the features of the official Nginx Docker image.
-  - Incorporates input from the `frappe-manger` Python package to create site-specific Nginx configurations from templates.
+  - Incorporates input from the `frappe-manager` Python package to create site-specific Nginx configurations from templates.
 
 - **MariaDB**: Manages the database and provides persistence storage using Docker volumes.
 
