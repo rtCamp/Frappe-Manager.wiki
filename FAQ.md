@@ -47,3 +47,11 @@
     - Use `localhost` as the redirect URI in Google Cloud.
     - Run `ln -sfn <replace-with-current-sitename.localhost> localhost` in the `sites` directory relative to the root of the Bench environment.
 
+#### **`fm create <sitename>` command fails**
+  - First delete the site or it will not run. `fm delete <sitename>`
+  - Now follow this checklist for error and solution.
+##### Checklist
+   - `Error response from daemon: Get https://ghcr.io/v2/rtcamp/frappe-manager-mailhog/manifests/v0.8.3: denied: denied`
+   <br>This might be issue with docker login to ghcr.io registry. Doing anonymous pull is recommended and to do that please logout of docker ghcr.io registry using this command `docker logout ghcr.io`.
+
+
