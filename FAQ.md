@@ -6,23 +6,44 @@
     - On Host: `tail -f /home/<currentuser>/frappe/example.localhost/workspace/logs/bench-start.log`
   - All other Bench-related logs are in the `./logs` directory relative to the Bench environment.
 
+#### **Install frappeverse app**
+  - Run `fm shell <sitename>` to open the site shell.
+  - Change directory to frappe-bench.
+  - Install the app e.g `erpnext`
+    ```bash
+    bench get-app erpnext
+    ```
+#### **Install custom app**
+  - Copy your custom app to `/home/<user>/frappe/<site>/workspace` dir.
+  - Run `fm shell <sitename>` to open the site shell.
+  - Change directory to frappe-bench.
+  - Install the app
+    ```bash
+    bench get-app /workspace/custom-app
+    ```
+
 #### **Create Custom App**
   - To create a custom app, use the following command in the Frappe container shell within the Bench environment:
     ```bash
     bench new-app example_app
     ```
-
 #### **Run Bench Commands**
-  - If you have used `fm code <sitename>`, make sure you are in the Bench environment directory. You can run Bench commands directly in the VSCode terminal.
+   - Open site shell. `fm shell <sitename>`
+   - cd to frappe-bench. `cd frappe-bench`
+   - You can run your bench commands here.
+
 
 #### **Restart Bench envrionment server**
   To restart the `bench start` server, you can use the enhanced bench command within the environment. This will automatically restart the development server for your Frappe-based apps, ensuring that changes take effect immediately.
 
 #### **VSCode Integration**
-  - The `fm code <sitename>` command opens VSCode and attaches it to the container. This enables full-featured IDE development. Default extensions are provided, and additional extensions can be installed using the `--extension/-e` flag.
+  The `fm code <sitename>` command opens VSCode and attaches it to the container. This enables full-featured IDE development. Default extensions are provided, and additional extensions can be installed using the `--extension/-e` flag.
+
+##### **Run Bench Commands in vscode**
+  If you have used `fm code <sitename>`, make sure you are in the Bench environment directory. You can run Bench commands directly in the VSCode terminal.
 
 #### **Develop Apps Utilizing Google API**
   - Subdomains of `localhost`, like `example.localhost`, are not supported as a redirect URI in Google Cloud. To fix this issue:
     - Use `localhost` as the redirect URI in Google Cloud.
-    - Run `ln -sfn <replacewithcurrentsitename.localhost> localhost` in the `sites` directory relative to the root of the Bench environment.
+    - Run `ln -sfn <replace-with-current-sitename.localhost> localhost` in the `sites` directory relative to the root of the Bench environment.
 
