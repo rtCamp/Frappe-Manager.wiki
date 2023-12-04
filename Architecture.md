@@ -13,8 +13,8 @@ The project is divided into these parts
 4. **Commands for Environment Management**: The Python package provides helpful commands to manage the FrappeManager environment. These commands streamline common development tasks.
 
 5. **CLI Directory Creation**: It creates a directory at `~/home/<currentuser>/frappe` to store `frappe-manger` managed sites. This contains 2 sub directories:
-- `logs` -> here cli logs are stored.
-- `sites` -> here sites docker compose project is stored.
+    - `logs` -> here cli logs are stored.
+    - `sites` -> here sites docker compose project is stored.
 
 ### Docker Compose Project
 
