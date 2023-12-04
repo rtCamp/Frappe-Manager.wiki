@@ -4,6 +4,7 @@
 > - [Python package](https://github.com/rtCamp/Frappe-Manager/wiki/Architecture#frappe-manager-python-package)
 > - [Docker compose project](https://github.com/rtCamp/Frappe-Manager/wiki/Architecture#docker-compose-project)
 > - [Exposed Ports](https://github.com/rtCamp/Frappe-Manager/wiki/Architecture#exposed-ports)
+> - [CLI logs](https://github.com/rtCamp/Frappe-Manager/wiki/Architecture#cli-logs)
 
  ### :arrow_forward: Commands
 > - [create](https://github.com/rtCamp/Frappe-Manager/wiki/create)

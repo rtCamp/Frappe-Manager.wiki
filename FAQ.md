@@ -10,7 +10,7 @@
     - On Host: `tail -f /home/<currentuser>/frappe/example.localhost/workspace/logs/bench-start.log`
   - All other Bench-related logs are in the `./logs` directory relative to the Bench environment.
 
-### **Install frappeverse app**
+### **Install Frappeverse app**
   - Run `fm shell <sitename>` to open the site shell.
   - Change directory to frappe-bench.
   - Install the app e.g `erpnext`
