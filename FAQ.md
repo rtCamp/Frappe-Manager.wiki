@@ -1,5 +1,9 @@
 ## How to
 
+### Restart frappe dev server
+  - Open frappe container shell `fm shell <sitename>`
+  - Run `bench restart`.
+
 ### **Check Logs**
   - `bench start` command logs can be found here:
     - In Container: `tail -f /workspace/logs/bench-start.log`
@@ -27,11 +31,11 @@
     ```bash
     bench new-app example_app
     ```
+
 ### **Run Bench Commands**
    - Open site shell. `fm shell <sitename>`
    - cd to frappe-bench. `cd frappe-bench`
    - You can run your bench commands here.
-
 
 ### **Restart Bench envrionment server**
   To restart the `bench start` server, you can use the enhanced bench command within the environment. This will automatically restart the development server for your Frappe-based apps, ensuring that changes take effect immediately.
@@ -42,6 +46,9 @@
 ##### **Run Bench Commands in vscode**
   If you have used `fm code <sitename>`, make sure you are in the Bench environment directory. You can run Bench commands directly in the VSCode terminal.
 
+##### **Restart frappe dev server in vscode**
+  Run `bench restart` in vscode terminal.
+
 ### **Develop Apps Utilizing Google API**
   - Subdomains of `localhost`, like `example.localhost`, are not supported as a redirect URI in Google Cloud. To fix this issue:
     - Use `localhost` as the redirect URI in Google Cloud.
@@ -50,6 +57,7 @@
 ### **`fm create <sitename>` command fails**
   - First delete the site or it will not run. `fm delete <sitename>`
   - Now follow this checklist for error and solution.
+
 ##### Checklist
    - `Error response from daemon: Get https://ghcr.io/v2/rtcamp/frappe-manager-mailhog/manifests/v0.8.3: denied: denied`
    <br>This might be issue with docker login to ghcr.io registry. Doing anonymous pull is recommended and to do that please logout of docker ghcr.io registry using this command `docker logout ghcr.io`.
