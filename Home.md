@@ -3,7 +3,7 @@ Frappe Manager (frappe-manager) is a tool that simplifies the process of creatin
 - If you have created site named `example` then it's url will be http://example.localhost.
 - **Default Branch**: In the `fm create <sitename>` command, the default `--frappe-branch` is set to `version-15`, and the default branch name for apps, specified with the `--apps` flag, is set to the default branch on GitHub.
 
-#### Operation Insights
+### Operation Insights
 
 - `frappe-manager` overrides the `bench restart` subcommand of `bench` provided by Frappe. It adds functionality to restart the bench development server within bench environment.
 - **Site Management**: Only one site can be active at a time in a single machine. When the `fm start <sitename>` command is given, all other sites are stopped, and the specified site is started.
