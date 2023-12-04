@@ -5,7 +5,7 @@
 > - [Docker compose project](https://github.com/rtCamp/Frappe-Manager/wiki/Architecture#docker-compose-project)
 > - [Exposed Ports](https://github.com/rtCamp/Frappe-Manager/wiki/Architecture#exposed-ports)
 
- ### [ :arrow_forward: Commands](https://github.com/rtCamp/Frappe-Manager/wiki/Commands)
+ ### :arrow_forward: Commands
 > - [create](https://github.com/rtCamp/Frappe-Manager/wiki/create)
 > - [delete](https://github.com/rtCamp/Frappe-Manager/wiki/delete)
 > - [code](https://github.com/rtCamp/Frappe-Manager/wiki/code)

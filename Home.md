@@ -1,51 +1,42 @@
 Frappe Manager (frappe-manager) is a tool that simplifies the process of creating and managing development environments for Frappe-based apps.
 
 - If you have created site named `example` then it's url will be http://example.localhost.
-- `frappe-manager` overrides the `bench` command provided by Frappe. It adds functionality to automatically restart the Bench development server on each invocation of the `bench` command within the Bench environment.
-- **Site Management**: Only one site can be active at a time in a single machine. When the `site start` command is given, all other sites are stopped, and the specified site is started.
-- **Default Branches**: In the `fm create <sitename>` command, the default `--frappe-branch` is set to `version-15`, and the default branch name for apps, specified with the `--apps` flag, is set to the default branch on GitHub.
-### Directory Structure
-```bash
-.
-├── Docker
-│   ├── README.md
-│   ├── build.sh
-│   ├── frappe
-│   │   ├── Dockerfile
-│   │   ├── bench-start.sh
-│   │   ├── bench-wrapper.sh
-│   │   ├── entrypoint.sh
-│   │   ├── supervisord.conf
-│   │   ├── user-script.sh
-│   │   └── zshrc
-│   ├── mailhog
-│   │   └── Dockerfile
-│   └── nginx
-│       ├── Dockerfile
-│       ├── entrypoint.sh
-│       └── template.conf
-├── LICENSE
-├── README.md
-├── development.md
-├── frappe-manager
-│   ├── __init__.py
-│   ├── docker_wrapper
-│   │   ├── DockerClient.py
-│   │   ├── DockerCompose.py
-│   │   ├── DockerException.py
-│   │   ├── __init__.py
-│   │   └── utils.py
-│   ├── main.py
-│   └── site_manager
-│       ├── Richprint.py
-│       ├── SiteCompose.py
-│       ├── __init__.py
-│       ├── manager.py
-│       ├── site.py
-│       └── templates
-│           └── docker-compose.tmpl
-├── poetry.lock
-└── pyproject.toml
+- **Default Branch**: In the `fm create <sitename>` command, the default `--frappe-branch` is set to `version-15`, and the default branch name for apps, specified with the `--apps` flag, is set to the default branch on GitHub.
 
-9 directories, 31 files
+### Operation Insights
+
+- `frappe-manager` overrides the `bench restart` command provided by Frappe. It adds functionality to restart the Bench development server within the Bench environment.
+- **Site Management**: Only one site can be active at a time in a single machine. When the `fm start <sitename>` command is given, all other sites are stopped, and the specified site is started.
+
+`frappe-manger` provides these commands as main interface to interact with this project via `fm` cli
+
+## `fm`
+
+FrappeManager for creating frappe development environments.
+
+**Usage**:
+
+```console
+$ fm [OPTIONS] COMMAND [ARGS]...
 ```
+
+**Options**:
+
+* `-v, --verbose`: Enable verbose output.
+* `--version`: Show Version.
+* `--install-completion`: Install completion for the current shell.
+* `--show-completion`: Show completion for the current shell, to copy it or customize the installation.
+* `--help`: Show this message and exit.
+
+**Commands**:
+
+* [`create`](https://github.com/rtCamp/Frappe-Manager/wiki/create): Create a new site.
+* [`delete`](https://github.com/rtCamp/Frappe-Manager/wiki/delete): Delete a site.
+* [`code`](https://github.com/rtCamp/Frappe-Manager/wiki/code): Open site in vscode.
+* [`list`](https://github.com/rtCamp/Frappe-Manager/wiki/list): Lists all of the available sites.
+* [`info`](https://github.com/rtCamp/Frappe-Manager/wiki/info): Shows information about given site.
+* [`logs`](https://github.com/rtCamp/Frappe-Manager/wiki/logs): Show logs for the given site.
+* [`shell`](https://github.com/rtCamp/Frappe-Manager/wiki/shell): Open shell for the give site.
+* [`start`](https://github.com/rtCamp/Frappe-Manager/wiki/start): Start a site.
+* [`stop`](https://github.com/rtCamp/Frappe-Manager/wiki/stop): Stop a site.
+
