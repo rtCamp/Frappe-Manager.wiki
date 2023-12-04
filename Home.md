@@ -1,3 +1,5 @@
+# Frappe Manager
+
 Frappe Manager (frappe-manager) is a tool that simplifies the process of creating and managing development environments for Frappe based apps.
 
 - If you have created site named `example` then it's url will be http://example.localhost.
