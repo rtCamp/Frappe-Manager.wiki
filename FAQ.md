@@ -43,10 +43,10 @@
 ### **VSCode Integration**
   The `fm code <sitename>` command opens VSCode and attaches it to the container. This enables full-featured IDE development. Default extensions are provided, and additional extensions can be installed using the `--extension/-e` flag.
 
-##### **Run bench commands in vscode**
+#### **Run bench commands in vscode**
   If you have used `fm code <sitename>`, make sure you are in the Bench environment directory. You can run Bench commands directly in the VSCode terminal.
 
-##### **Restart frappe dev server in vscode**
+#### **Restart frappe dev server in vscode**
   Run `bench restart` in vscode terminal.
 
 ### **Develop apps utilizing Google API**
