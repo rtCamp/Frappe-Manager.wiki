@@ -49,10 +49,10 @@ The Docker Compose project exposes the following ports:
 - Port 9000 for the Node SocketIO server, used by Frappe for WebSocket polling.
 
 ### CLI logs
-- are stored in `/home/<user>/frappe/logs/fm.log`
-- logs contains:
+- Stored in `/home/<user>/frappe/logs/fm.log`
+- Logs contains:
   - every fm command invoked by user.
   - executed docker commands, command output and return code.
   - exception happend during runtime.
-- logs are rotated when the log size hits 10 MB, creates files like fm.log.1 when rotate limit is reached.
+- Logs are rotated when the log size hits `10MB`, creates files like `fm.log.1` when rotate limit is reached and only 3 such files are kept.
 
