@@ -1,4 +1,4 @@
-Frappe Manager (frappe-manager) is a tool that simplifies the process of creating and managing development environments for Frappe based apps.
+Frappe-Manager (frappe-manager) is a tool that simplifies the process of creating and managing development environments for Frappe based apps.
 
 - If you have created site named `example` then it's url will be http://example.localhost.
 - **Default Branch**: In the `fm create <sitename>` command, the default `--frappe-branch` is set to `version-15`, and the default branch name for apps, specified with the `--apps` flag, is set to the default branch on GitHub.
