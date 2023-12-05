@@ -4,6 +4,15 @@
   - Open frappe container shell `fm shell <sitename>`
   - Run `bench restart`.
 
+### Logs location
+Here are the location you should check for logs.
+
+#### CLI log 
+CLI logs can be found at `/home/<user>/frappe/logs/fm.log`
+
+#### Frappe dev server logs
+Frappe dev server log can be found at `/home/<user>/frappe/sites/<sitename>/workspace/logs/bench-start.log`
+
 ### **Check frappe dev server logs**
   - `bench start` command logs can be found here:
     - In Container: `tail -f /workspace/logs/bench-start.log`
@@ -61,5 +70,4 @@
 ##### Checklist
    - `Error response from daemon: Get https://ghcr.io/v2/rtcamp/frappe-manager-mailhog/manifests/v0.8.3: denied: denied`
    <br>This might be issue with docker login to ghcr.io registry. Doing anonymous pull is recommended and to do that please logout of docker ghcr.io registry using this command `docker logout ghcr.io`.
-
 
