@@ -69,5 +69,8 @@ Frappe dev server log can be found at `/home/<user>/frappe/sites/<sitename>/work
 
 ##### Checklist
    - `Error response from daemon: Get https://ghcr.io/v2/rtcamp/frappe-manager-mailhog/manifests/v0.8.3: denied: denied`
-   <br>This might be issue with docker login to ghcr.io registry. Doing anonymous pull is recommended and to do that please logout of docker ghcr.io registry using this command `docker logout ghcr.io`.
+<br>When you're logged into the Docker ghcr.io registry and your GitHub Personal Access Token (PAT) has expired, you'll encounter this issue. There are two solutions available, so choose the one that suits you best:
+       - Log out of the Docker ghcr.io registry by executing this command: `docker logout ghcr.io` then rerun fm command.
+<br>OR
+       - Generate a new PAT, use it for re-login into ghcr.io, and then rerun fm command."
 
