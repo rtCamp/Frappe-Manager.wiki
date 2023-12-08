@@ -72,5 +72,5 @@ Frappe dev server log can be found at `/home/<user>/frappe/sites/<sitename>/work
 <br>When you're logged into the Docker ghcr.io registry and your GitHub Personal Access Token (PAT) has expired, you'll encounter this issue. There are two solutions available, so choose the one that suits you best:
        - Log out of the Docker ghcr.io registry by executing this command: `docker logout ghcr.io` then rerun fm command.
 <br>OR
-       - Generate a new PAT, use it for re-login into ghcr.io, and then rerun fm command."
+       - Generate a new PAT, use it for re-login into ghcr.io, and then rerun fm command.
 
