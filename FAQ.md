@@ -47,7 +47,7 @@ Frappe dev server log can be found at `/home/<user>/frappe/sites/<sitename>/work
    - You can run your bench commands here.
 
 ### **Restart bench environment server**
-  To restart the `bench start` server, you can use the enhanced bench command within the environment. This will automatically restart the development server for your Frappe-based apps, ensuring that changes take effect immediately.
+  To restart the development server of Frappe which is started by using `bench start`, you can use the command `bench restart` in the frappe container.
 
 ### **VSCode Integration**
   The `fm code <sitename>` command opens VSCode and attaches it to the container. This enables full-featured IDE development. Default extensions are provided, and additional extensions can be installed using the `--extension/-e` flag.
