@@ -6,6 +6,9 @@
 > - [Exposed Ports](https://github.com/rtCamp/Frappe-Manager/wiki/Architecture#exposed-ports)
 > - [CLI logs](https://github.com/rtCamp/Frappe-Manager/wiki/Architecture#cli-logs)
 
+ ### [::arrows_counterclockwise:️: Migrations ](https://github.com/rtCamp/Frappe-Manager/wiki/Migrations)
+
+
  ### :arrow_forward: Commands
 > - [create](https://github.com/rtCamp/Frappe-Manager/wiki/create)
 > - [delete](https://github.com/rtCamp/Frappe-Manager/wiki/delete)
