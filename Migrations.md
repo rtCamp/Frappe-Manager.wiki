@@ -10,7 +10,7 @@ If you need to manually migrate your site, follow these steps:
     cd ~/frappe/archived/frappe.localhost
     ```
 
-2. Start the Docker Compose project using the following command:
+2. Start the Docker Compose project using the following command. Ignore `nginx` container port bind issues. 
     ```bash
     docker compose up -d
     ```
@@ -95,4 +95,3 @@ If you need to manually migrate your site, follow these steps:
     ```
 
 Your site should now be successfully migrated.
-
