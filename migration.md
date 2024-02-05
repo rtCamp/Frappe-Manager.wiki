@@ -1,0 +1,97 @@
+# Migrations
+
+## Manual Migration Procedure
+
+If you need to manually migrate your site, follow these steps:
+
+1. Navigate to your site directory. For example, if you want to migrate the site `frappe.localhost` located at `~/frappe/archived/frappe.localhost`:
+    ```bash
+    cd ~/frappe/archived/frappe.localhost
+    ```
+
+2. Start the Docker Compose project using the following command:
+    ```bash
+    docker compose up -d
+    ```
+
+3. Open a shell in the `frappe` container with the specified user and working directory:
+    ```bash
+    docker compose exec --user frappe --workdir /workspace/frappe-bench frappe bash
+    ```
+
+4. Change the directory to `/workspace/frappe-bench` and run the command to take a backup:
+    ```bash
+    bench --site <sitename> backup
+    ```
+   Ensure that the backup is successfully created in the directory `/workspace/frappe-bench/sites/<sitename>/private/backup` and contains the required data.
+
+5. Remove all containers and volumes:
+    ```bash
+    docker compose down -v
+    ```
+
+6. Create a template site with the same name as the previous one:
+    ```bash
+    fm create frappe.localhost --template
+    ```
+
+7. Replace the `workspace` directory from the previous site with the one from the new site.
+
+8. Start the site:
+    ```bash
+    fm start frappe.localhost 
+    ```
+
+9. Retrieve the required global-db info and site db-info using the command:
+    ```bash
+    fm info frappe.localhost
+    ```
+   Note down the global database password (`GLOBAL_DB_PASS`), user (`GLOBAL_DB_USER`), site database user (`SITE_DB_USER`), database password (`site-db-pass`), and database name (`site-db-name`).
+
+10. Open the shell of the site:
+    ```bash
+    fm shell frappe.localhost
+    ```
+
+11. Set up the database using the gathered information:
+
+    ```bash
+    # Set up variables using the info from step 9.
+
+    GLOBAL_DB_USER='REPLACE_ME_WITH_GLOBAL_DB_USER'
+    GLOBAL_DB_PASS='REPLACE_ME_WITH_GLOBAL_DB_PASS'
+    SITE_DB_NAME='REPLACE_ME_WITH_SITE_DB_NAME'
+    SITE_DB_USER='REPLACE_ME_WITH_SITE_DB_USER'
+    SITE_DB_PASS='REPLACE_ME_WITH_SITE_DB_PASS'
+    SITE_DB_SQL_GZ_PATH='REPLACE_ME_WITH_SITE_DB_SQL_GZ_PATH'
+    # path should look like this   /workspace/frappe-bench/sites/frappe.localhost/private/backups/20240205_153643-frappe_localhost-database.sql.gz
+    SITE_DB_SQL_PATH='REPLACE_ME_WITH_SITE_DB_SQL_PATH'
+    
+    # Gunzip the database
+
+    gunzip $SITE_DB_SQL_GZ_PATH
+
+    # Create the database
+
+    /usr/bin/mariadb -u"$GLOBAL_DB_USER" -p"$GLOBAL_DB_PASS" -h'global-db' -P3306 -e 'CREATE DATABASE IF NOT EXISTS `'"$SITE_DB_NAME"'`;'
+
+    # Create the user
+
+    /usr/bin/mariadb -u"$GLOBAL_DB_USER" -p"$GLOBAL_DB_PASS" -h'global-db' -P3306 -e 'CREATE USER `'"$SITE_DB_USER"'`@`%` IDENTIFIED BY "'"$SITE_DB_PASS"'";'
+
+    # Grant all privileges to the newly created user for the created database
+
+    /usr/bin/mariadb -u"$GLOBAL_DB_USER" -p"$GLOBAL_DB_PASS" -h'global-db' -P3306 -e 'GRANT ALL PRIVILEGES ON `'"$SITE_DB_NAME"'`.* TO `'"$SITE_DB_USER"'`@`%`;'
+
+    # Import the database
+
+    /usr/bin/mariadb -u"$SITE_DB_USER" -p"$SITE_DB_PASS" -h'global-db' -P3306 $SITE_DB_NAME < $SITE_DB_SQL_PATH
+    ```
+
+12. Restart the site:
+    ```bash
+    bench restart
+    ```
+
+Your site should now be successfully migrated.
+
