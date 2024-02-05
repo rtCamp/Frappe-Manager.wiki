@@ -25,23 +25,23 @@ Located at `~/frappe/services`, this project includes two services:
   * This service serves as the central database for all sites. All site databases are stored here. The service uses the `mariadb:10.6` image.
   * The database credentials and configuration are stored in Docker secrets. 
   * The following directories are mounted for this service:
-   - `fm-global-db-data` volume to `/var/lib/mysql` for database data (OSX) or `./mariadb/data` to `/var/lib/mysql` (Linux)
-   - `./mariadb/conf` to `/etc/mysql` for configuration files
-   - `./mariadb/logs` to `/var/log/mysql` for log files
+    - `fm-global-db-data` volume to `/var/lib/mysql` for database data (OSX) or `./mariadb/data` to `/var/lib/mysql` (Linux)
+    - `./mariadb/conf` to `/etc/mysql` for configuration files
+    - `./mariadb/logs` to `/var/log/mysql` for log files
 
 2. **global-nginx-proxy**: 
   * This service functions as a reverse proxy for all sites and exposes host ports 80 and 443. It uses the `jwilder/nginx-proxy` image and restarts automatically. 
   * The following directories are mounted for this service:
-   - `./nginx-proxy/certs` to `/etc/nginx/certs` for SSL certificates
-   - `./nginx-proxy/dhparam` to `/etc/nginx/dhparam` for Diffie-Hellman parameters
-   - `./nginx-proxy/confd` to `/etc/nginx/conf.d` for additional configuration files
-   - `./nginx-proxy/htpasswd` to `/etc/nginx/htpasswd` for HTTP Basic Authentication
-   - `./nginx-proxy/vhostd` to `/etc/nginx/vhost.d` for vhost configuration
-   - `./nginx-proxy/html` to `/usr/share/nginx/html` for static HTML files
-   - `./nginx-proxy/logs` to `/var/log/nginx` for log files
-   - `./nginx-proxy/run` to `/var/run` for PID files
-   - `./nginx-proxy/cache` to `/var/cache/nginx` for caching
-   - `/var/run/docker.sock` to `/tmp/docker.sock:ro` for Docker socket
+    - `./nginx-proxy/certs` to `/etc/nginx/certs` for SSL certificates
+    - `./nginx-proxy/dhparam` to `/etc/nginx/dhparam` for Diffie-Hellman parameters
+    - `./nginx-proxy/confd` to `/etc/nginx/conf.d` for additional configuration files
+    - `./nginx-proxy/htpasswd` to `/etc/nginx/htpasswd` for HTTP Basic Authentication
+    - `./nginx-proxy/vhostd` to `/etc/nginx/vhost.d` for vhost configuration
+    - `./nginx-proxy/html` to `/usr/share/nginx/html` for static HTML files
+    - `./nginx-proxy/logs` to `/var/log/nginx` for log files
+    - `./nginx-proxy/run` to `/var/run` for PID files
+    - `./nginx-proxy/cache` to `/var/cache/nginx` for caching
+    - `/var/run/docker.sock` to `/tmp/docker.sock:ro` for Docker socket
 
 ### Implementation differences between OSX and Linux
 
