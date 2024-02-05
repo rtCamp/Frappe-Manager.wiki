@@ -47,7 +47,7 @@ If you need to manually migrate your site, follow these steps:
     ```bash
     fm info frappe.localhost
     ```
-   Note down the global database password (`GLOBAL_DB_PASS`), user (`GLOBAL_DB_USER`), site database user (`SITE_DB_USER`), database password (`site-db-pass`), and database name (`site-db-name`).
+   Note down the global database password (`GLOBAL_DB_PASS`), user (`GLOBAL_DB_USER`), site database user (`SITE_DB_USER`), database password (`SITE_DB_PASS`), and database name (`SITE_DB_NAME`).
 
 10. Open the shell of the site:
     ```bash
