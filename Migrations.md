@@ -1,4 +1,3 @@
-# Migrations
 Migrations are executed following the initial invocation of `fm` after updating fm.
 
 ## Manual Migration Procedure
