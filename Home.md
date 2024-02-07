@@ -6,7 +6,6 @@ Frappe-Manager (frappe-manager) is a tool that simplifies the process of creatin
 ### Operation Insights
 
 - `frappe-manager` overrides the `bench restart` subcommand of `bench` provided by Frappe. It adds functionality to restart the bench development server within bench environment.
-- **Site Management**: Only one site can be active at a time in a single machine. When the `fm start <sitename>` command is given, all other sites are stopped, and the specified site is started.
 
 `frappe-manger` provides these commands as main interface to interact with this project via `fm` cli
 
@@ -31,6 +30,7 @@ $ fm [OPTIONS] COMMAND [ARGS]...
 **Commands**:
 
 * [`create`](https://github.com/rtCamp/Frappe-Manager/wiki/create): Create a new site.
+* [`services`](https://github.com/rtCamp/Frappe-Manager/wiki/services): Create a new site.
 * [`delete`](https://github.com/rtCamp/Frappe-Manager/wiki/delete): Delete a site.
 * [`code`](https://github.com/rtCamp/Frappe-Manager/wiki/code): Open site in vscode.
 * [`list`](https://github.com/rtCamp/Frappe-Manager/wiki/list): Lists all of the available sites.
