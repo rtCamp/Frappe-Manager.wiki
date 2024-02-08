@@ -11,13 +11,13 @@ Here are the location you should check for logs.
 CLI logs can be found at `/home/<user>/frappe/logs/fm.log`
 
 #### Frappe dev server logs
-Frappe dev server log can be found at `/home/<user>/frappe/sites/<sitename>/workspace/logs/bench-start.log`
+Frappe dev server log can be found at:
+- `/home/<user>/frappe/sites/<sitename>/workspace/frappe-bench/logs/web.dev.log`
+- `/home/<user>/frappe/sites/<sitename>/workspace/logs/bench-start.log` (will be deprecated)
 
 ### **Check frappe dev server logs**
-  - `bench start` command logs can be found here:
-    - In Container: `tail -f /workspace/logs/bench-start.log`
-    - On Host: `tail -f /home/<currentuser>/frappe/example.localhost/workspace/logs/bench-start.log`
-  - All other Bench-related logs are in the `./logs` directory relative to the Bench environment.
+To check the logs you can tail the above files or use `fm logs <sitename> --follow` this will show the logs.
+All other Bench-related logs are in the `./logs` directory relative to the Bench environment.
 
 ### **Install Frappeverse app**
   - Run `fm shell <sitename>` to open the site shell.
@@ -27,7 +27,7 @@ Frappe dev server log can be found at `/home/<user>/frappe/sites/<sitename>/work
     bench get-app erpnext
     ```
 ### **Install custom app**
-  - Copy your custom app to `/home/<user>/frappe/<site>/workspace` dir.
+  - Copy your custom app to `/home/<user>/frappe/sites/<site>/workspace` dir.
   - Run `fm shell <sitename>` to open the site shell.
   - Change directory to frappe-bench.
   - Install the app
