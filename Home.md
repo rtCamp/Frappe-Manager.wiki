@@ -13,13 +13,13 @@ Frappe-Manager (frappe-manager) is a tool that simplifies the process of creatin
 
 CLI tool for creating Frappe development environments.
 
-**Usage**:
+### **Usage**:
 
 ```console
 $ fm [OPTIONS] COMMAND [ARGS]...
 ```
 
-**Options**:
+#### **Options**:
 
 * `-v, --verbose`: Enable verbose output.
 * `--version`: Show Version.
@@ -27,7 +27,7 @@ $ fm [OPTIONS] COMMAND [ARGS]...
 * `--show-completion`: Show completion for the current shell, to copy it or customize the installation.
 * `--help`: Show this message and exit.
 
-**Commands**:
+#### **Commands**:
 
 * [`create`](https://github.com/rtCamp/Frappe-Manager/wiki/create): Create a new site.
 * [`services`](https://github.com/rtCamp/Frappe-Manager/wiki/services): Create a new site.
