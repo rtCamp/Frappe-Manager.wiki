@@ -7,7 +7,7 @@ Frappe-Manager (frappe-manager) is a tool that simplifies the process of creatin
 
 - `frappe-manager` overrides the `bench restart` subcommand of `bench`. It adds functionality to restart the bench development server within bench environment.
 
-`frappe-manger` provides these commands as main interface to interact with this project via `fm` cli
+`frappe-manager` provides these commands as main interface to interact with this project via `fm` cli
 
 ## `fm`
 
