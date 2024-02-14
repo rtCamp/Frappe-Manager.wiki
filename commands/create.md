@@ -18,10 +18,12 @@ $ fm create [OPTIONS] SITENAME
 
 * `-a, --apps TEXT`: FrappeVerse apps to install. App should be specified in format <appname>:<branch> or <appname>.
 * `--developer-mode / --no-developer-mode`: Enable developer mode  [default: developer-mode]
-* `--frappe-branch TEXT`: Specify the branch name for frappe app  [default: version-14]
+* `--frappe-branch TEXT`: Specify the branch name for frappe app  [default: version-15]
+* `--template / --no-template`: Create template site.  [default: no-template]
 * `--admin-pass TEXT`: Default Password for the standard 'Administrator' User. This will be used as the password for the Administrator User for all new sites  [default: admin]
 * `--enable-ssl / --no-enable-ssl`: Enable https  [default: no-enable-ssl]
 * `--help`: Show this message and exit.
+
 
 **Examples**:
 
