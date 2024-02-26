@@ -10,6 +10,8 @@
 
  ### :arrow_forward: Commands
 > - [create](https://github.com/rtCamp/Frappe-Manager/wiki/create)
+> - [services](https://github.com/rtCamp/Frappe-Manager/wiki/services)
+> - [self](https://github.com/rtCamp/Frappe-Manager/wiki/self)
 > - [delete](https://github.com/rtCamp/Frappe-Manager/wiki/delete)
 > - [code](https://github.com/rtCamp/Frappe-Manager/wiki/code)
 > - [list](https://github.com/rtCamp/Frappe-Manager/wiki/list)
