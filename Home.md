@@ -30,6 +30,7 @@ $ fm [OPTIONS] COMMAND [ARGS]...
 #### **Commands**:
 
 * [`create`](https://github.com/rtCamp/Frappe-Manager/wiki/create): Create a new site.
+* [`self`](https://github.com/rtCamp/Frappe-Manager/wiki/self): Perform operations related to the...
 * [`services`](https://github.com/rtCamp/Frappe-Manager/wiki/services): Create a new site.
 * [`delete`](https://github.com/rtCamp/Frappe-Manager/wiki/delete): Delete a site.
 * [`code`](https://github.com/rtCamp/Frappe-Manager/wiki/code): Open site in vscode.
