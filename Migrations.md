@@ -2,6 +2,7 @@ Migrations are executed following the initial invocation of `fm` after updating 
 
 ## Manual Migration Procedure
 
+### `v0.10.0`
 If you need to manually migrate your site, follow these steps:
 
 1. Navigate to your site directory. For example, if you want to migrate the site `frappe.localhost` located at `~/frappe/archived/frappe.localhost`:
