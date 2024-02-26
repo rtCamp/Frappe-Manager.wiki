@@ -16,7 +16,7 @@ $ fm create [OPTIONS] SITENAME
 
 **Options**:
 
-* `-a, --apps TEXT`: FrappeVerse apps to install. App should be specified in format <appname>:<branch> or <appname>.
+* `-a, --apps TEXT`: FrappeVerse apps to install. App should be specified in format \<appname\>:\<branch\> or \<appname\>.
 * `--developer-mode / --no-developer-mode`: Enable developer mode  [default: developer-mode]
 * `--frappe-branch TEXT`: Specify the branch name for frappe app  [default: version-15]
 * `--template / --no-template`: Create template site.  [default: no-template]
