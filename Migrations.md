@@ -1,6 +1,15 @@
 Migrations are executed following the initial invocation of `fm` after updating fm.
 
 ## Manual Migration Procedure
+### `v0.11.0`
+
+1. Create a template site with the same name as the previous one.
+    ```bash
+    fm create frappe.localhost --template
+    ```
+
+2. Replace the `workspace` directory from the previous site with the one from the new site.
+3. Verify whether the environment variables match those in the previous site `docker-compose.yml` file.
 
 ### `v0.10.0`
 If you need to manually migrate your site, follow these steps:
