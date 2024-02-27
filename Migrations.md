@@ -5,7 +5,7 @@ Migrations are executed following the initial invocation of `fm` after updating 
 ### `v0.10.0`
 If you need to manually migrate your site, follow these steps:
 
-1. Navigate to your site directory. For example, if you want to migrate the site `frappe.localhost` located at `~/frappe/archived/frappe.localhost`:
+1. Navigate to your site directory. For example, if you want to migrate the site `frappe.localhost` located at `~/frappe/archived/frappe.localhost`.
     ```bash
     cd ~/frappe/archived/frappe.localhost
     ```
@@ -15,23 +15,24 @@ If you need to manually migrate your site, follow these steps:
     docker compose up -d
     ```
 
-3. Open a shell in the `frappe` container with the specified user and working directory:
+3. Open a shell in the `frappe` container with the specified user and working directory.
     ```bash
     docker compose exec --user frappe --workdir /workspace/frappe-bench frappe bash
     ```
 
-4. Change the directory to `/workspace/frappe-bench` and run the command to take a backup:
+4. Change the directory to `/workspace/frappe-bench` and run the command to take a backup.
     ```bash
     bench --site <sitename> backup
     ```
    Ensure that the backup is successfully created in the directory `/workspace/frappe-bench/sites/<sitename>/private/backup` and contains the required data.
 
-5. Remove all containers and volumes:
+5. Remove all containers and volumes.
+    > This command will delete MariaDB data as well. To prevent this, exclude the `-v` option from the command.
     ```bash
     docker compose down -v
     ```
 
-6. Create a template site with the same name as the previous one:
+6. Create a template site with the same name as the previous one.
     ```bash
     fm create frappe.localhost --template
     ```
@@ -43,7 +44,7 @@ If you need to manually migrate your site, follow these steps:
     fm start frappe.localhost 
     ```
 
-9. Retrieve the required global-db info and site db-info using the command:
+9. Retrieve the required global-db info and site db-info using the command.
     ```bash
     fm info frappe.localhost
     ```
@@ -54,7 +55,7 @@ If you need to manually migrate your site, follow these steps:
     fm shell frappe.localhost
     ```
 
-11. Set up the database using the gathered information:
+11. Set up the database using the gathered information.
 
     ```bash
     # Set up variables using the info from step 9.
@@ -89,7 +90,7 @@ If you need to manually migrate your site, follow these steps:
     /usr/bin/mariadb -u"$SITE_DB_USER" -p"$SITE_DB_PASS" -h'global-db' -P3306 $SITE_DB_NAME < $SITE_DB_SQL_PATH
     ```
 
-12. Restart the site:
+12. Restart the site.
     ```bash
     bench restart
     ```
