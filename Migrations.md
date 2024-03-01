@@ -10,6 +10,11 @@ Migrations are executed following the initial invocation of `fm` after updating 
 
 2. Replace the `workspace` directory from the previous site with the one from the new site.
 3. Verify whether the environment variables match those in the previous site `docker-compose.yml` file.
+4. Start the site.
+    ```bash
+    fm start frappe.localhost 
+    ```
+Your site should now be successfully migrated.
 
 ### `v0.10.0`
 If you need to manually migrate your site, follow these steps:
@@ -48,7 +53,7 @@ If you need to manually migrate your site, follow these steps:
 
 7. Replace the `workspace` directory from the previous site with the one from the new site.
 
-8. Start the site:
+8. Start the site.
     ```bash
     fm start frappe.localhost 
     ```
