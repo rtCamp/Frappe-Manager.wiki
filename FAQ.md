@@ -74,3 +74,13 @@ All other Bench-related logs are in the `./logs` directory relative to the Bench
 <br>OR
        - Generate a new PAT, use it for re-login into ghcr.io, and then rerun fm command.
 
+### **Does it work on WSL**
+  - Yes. We tested it locally on our WSL setup and it works fine.
+    - After creating a site, add your site to the hosts file in your windows. Go to `C:\Windows\System32\drivers\etc\hosts` and add `127.0.0.1 <sitename>.localhost` at the end of the file. This will allow you to access the site locally in your windows machine
+    - You need to have admin access to edit this file. And also open the file editor [say notepad] in admin mode (Run as administrator).
+
+##### Checklist
+   - WSL version: 2.0.3.0 // This is WSL 2 preview version. Normal one should work fine as well
+   - Kernel version: 5.15.123.1-1
+   - WSLg version: 1.0.58
+   - WinVer: Win 11 Pro 23H2 (OS Build 22631.3235)
