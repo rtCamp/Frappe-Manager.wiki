@@ -8,13 +8,13 @@
 4. **Environment Management Commands**: Provides commands to manage the FrappeManager environment, streamlining common development tasks.
 5. **CLI Directory Creation**: Creates a directory at ~/frappe to store frappe-manager managed benches. This directory contains the following subdirectories:
 
-  | Directory  | Purpose                                    |
-  |------------|--------------------------------------------|
-  | `logs`     | cli logs                                   |
-  | `sites`    | Docker Compose project for benches         |
-  | `migration`| migration backups                          |
-  | `archived` | failed migrated benches                    |
-  | `services` | Docker Compose project for services        |
+    | Directory  | Purpose                                    |
+    |------------|--------------------------------------------|
+    | `logs`     | cli logs                                   |
+    | `sites`    | Docker Compose project for benches         |
+    | `migration`| migration backups                          |
+    | `archived` | failed migrated benches                    |
+    | `services` | Docker Compose project for services        |
 
 ## Services Compose Project
 
