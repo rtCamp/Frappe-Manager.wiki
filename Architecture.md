@@ -3,19 +3,17 @@
 - Introduces `fm` command.
 - Serves as the entry point for the Frappe-Manager project and provides the following key functionalities:
 1. **Metadata Generation**: Generates essential metadata required for setting up a Bench environment, including benchname, admin password, and the list of Frappeverse apps to be installed.
-
 2. **Docker Compose Configuration**: Customizes and generates a Docker Compose project using the metadata as input for the entrypoint script. This project contains various services to support Frappe development.
-
 3. **Docker Compose Management**: Wraps the Docker Compose CLI to manage the Docker Compose project, allowing for easy control and orchestration of containers for the development environment.
-
 4. **Environment Management Commands**: Provides commands to manage the FrappeManager environment, streamlining common development tasks.
-
 5. **CLI Directory Creation**: Creates a directory at ~/frappe to store frappe-manager managed benches. This directory contains the following subdirectories:
-    - `logs`: Stores cli logs.
-    - `sites`: Stores the Docker Compose project for benches.
-    - `migration`: Stores migration backups.
-    - `archived`: Stores failed migrated benches.
-    - `services`: Stores the Docker Compose project for services.
+  | Directory  | Purpose                                    |
+  |------------|--------------------------------------------|
+  | `logs`     | cli logs                                   |
+  | `sites`    | Docker Compose project for benches         |
+  | `migration`| migration backups                          |
+  | `archived` | failed migrated benches                    |
+  | `services` | Docker Compose project for services        |
 
 ## Services Compose Project
 
