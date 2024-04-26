@@ -1,9 +1,7 @@
-### Python Package `frappe-manager` 
----
+## Python Package `frappe-manager` 
 
 - Introduces `fm` command
 - Serves as the entry point for the Frappe-Manager project and provides the following key functionalities:
-
 1. **Metadata Generation**: Generates essential metadata required for setting up a Bench environment, including benchname, admin password, and the list of Frappeverse apps to be installed.
 
 2. **Docker Compose Configuration**: Customizes and generates a Docker Compose project using the metadata as input for the entrypoint script. This project contains various services to support Frappe development.
@@ -19,15 +17,15 @@
     - `archived`: Stores failed migrated benches.
     - `services`: Stores the Docker Compose project for services.
 
-### Services Compose Project
----
+## Services Compose Project
 
 - Located at `~/frappe/services`.
 - Manages these two services:
+- On MacOS, The `user` directive in Docker Compose is not utilized in OSX because the osxfs file system driver automatically handles UID/GID remapping. This ensures that files created within the container maintain the correct permissions when accessed from the host, and vice versa.
+- On Linux, the `user` directive is used to specify the user (and group) under which the container runs. This is often necessary to prevent permission issues on Linux.
+### Services compose services
 
-#### Services compose services
-
-- **global-db**
+#### 1. global-db
   * This service serves as the central database for all benches. All bench databases are stored here.
   * Uses `mariadb:10.6` image.
   * The database credentials and configuration are stored in Docker secrets. 
@@ -41,7 +39,7 @@
     | `./mariadb/logs`      | `/var/log/mysql`  | Log files                |
 
 
-- **global-nginx-proxy**: 
+#### 2. global-nginx-proxy
   * This service functions as a reverse proxy for all benches and exposes ports `80` and `443` to host.
   * Uses `jwilder/nginx-proxy` image.
   * The following directories are mounted for this service:
@@ -60,22 +58,10 @@
     | `./nginx-proxy/cache`    | `/var/cache/nginx`      | caching                              |
     | `/var/run/docker.sock`   | `/tmp/docker.sock:ro`   | Docker socket                        |
 
-#### Implementation differences between OSX and Linux
-
-##### OSX
-The `user` directive in Docker Compose is not utilized in OSX because the osxfs file system driver automatically handles UID/GID remapping. This ensures that files created within the container maintain the correct permissions when accessed from the host, and vice versa.
-
-**global-db**: For data persistence, a Docker volume mount (`fm-global-db-data`) is used instead of a bind mount(causes issues on macOS).
-
-##### Linux
-On Linux, the `user` directive is used to specify the user (and group) under which the container runs. This is often necessary to prevent permission issues on Linux.
-
-**global-db**: A bind mount (`./mariadb/data`) is used for data persistence.
-
-### Bench Compose Project 
+## Bench Compose Project 
 
 - Bench compose compose project compose off bench services, worker services and Admin Tools services.
-- Bench configuration can be changed using `bench_config.toml` configuration file.
+- Bench configuration can be changed using `bench_config.toml` configuration file. Which is created after a bench is created.
 - Workers services are set to active by default and remain operational as long as the bench is running.
 - Admin tools services are enabled and disabled based on `bench_config.toml`.
 
@@ -105,11 +91,10 @@ On Linux, the `user` directive is used to specify the user (and group) under whi
   - Custom build provided arm64 supported image.
   - An email testing tool with a fake SMTP server underneath, enabling email testing during development.
 
-### CLI logs
+## CLI logs
 - Stored in `/home/<user>/frappe/logs/fm.log`
 - Logs contains:
   - every fm command invoked by user.
   - executed docker commands, command output and return code.
   - exception happend during runtime.
-- Logs are rotated when the log size hits `10MB`, creates files like `fm.log.1` when rotate limit is reached and only 3 such files are kept.
-
+- Logs are rotated when the log size hits `10MB`, the previous file is compressed as `fm.log.1` when rotate limit is reached and only 3 such files are kept.
