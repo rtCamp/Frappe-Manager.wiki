@@ -28,7 +28,7 @@ The `frappe-manager` Python package introduces the `fm` command, serving as the 
 - On Linux, the `user` directive is used to specify the user (and group) under which the container runs. This is often necessary to prevent permission issues on Linux.
 ### Services compose services
 
-#### global-db
+- global-db
   * This service serves as the central database for all benches. All bench databases are stored here.
   * Uses `mariadb:10.6` image.
   * The database credentials and configuration are stored in Docker secrets. 
@@ -42,7 +42,7 @@ The `frappe-manager` Python package introduces the `fm` command, serving as the 
     | `./mariadb/logs`      | `/var/log/mysql`  | Log files                |
 
 
-#### global-nginx-proxy
+- global-nginx-proxy
   * This service functions as a reverse proxy for all benches and exposes ports `80` and `443` to host.
   * Uses `jwilder/nginx-proxy` image.
   * The following directories are mounted for this service:
