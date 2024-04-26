@@ -7,6 +7,7 @@
 3. **Docker Compose Management**: Wraps the Docker Compose CLI to manage the Docker Compose project, allowing for easy control and orchestration of containers for the development environment.
 4. **Environment Management Commands**: Provides commands to manage the FrappeManager environment, streamlining common development tasks.
 5. **CLI Directory Creation**: Creates a directory at ~/frappe to store frappe-manager managed benches. This directory contains the following subdirectories:
+
   | Directory  | Purpose                                    |
   |------------|--------------------------------------------|
   | `logs`     | cli logs                                   |
