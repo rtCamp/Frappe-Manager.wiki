@@ -30,9 +30,10 @@ $ fm create [OPTIONS] BENCHNAME
 - When the `-apps` flag is utilized without specifying a `<branch>`, the behavior is as follows:
   - If the specified app is prebaked, the prebaked version will be utilized.
   - If the specified app is not prebaked, the default branch from the repository will be used.
-- The Frappeverse apps prebaked in the Frappe Docker images include:
-  1. `erpnext` : `version-15`
-  2. `hrms` : `version-15`
+- Frappeverse apps are prebaked in the Frappe Docker images includes:
+    - `frappe` : `version-15`
+    - `erpnext` : `version-15`
+    - `hrms` : `version-15`
 
 **Examples**:
 
