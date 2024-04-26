@@ -14,10 +14,12 @@ $ fm ssl [OPTIONS] COMMAND [ARGS]...
 
 **Commands**:
 
-* `delete`
-* `renew`
+* [`delete`](https://github.com/rtCamp/Frappe-Manager/wiki/ssl#fm-ssl-delete) : Delete bench ssl certficate.
+* [`renew`](https://github.com/rtCamp/Frappe-Manager/wiki/ssl#fm-ssl-renew)  : Renew bench ssl certificate.
 
 ### `fm ssl delete`
+
+Delete bench ssl certficate.
 
 **Usage**:
 
@@ -34,6 +36,8 @@ $ fm ssl delete [OPTIONS] [BENCHNAME]
 * `--help`: Show this message and exit.
 
 ### `fm ssl renew`
+
+Renew bench ssl certficate.
 
 **Usage**:
 
