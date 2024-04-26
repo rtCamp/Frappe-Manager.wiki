@@ -1,6 +1,6 @@
-## Python Package `frappe-manager` 
+## Python Package `frappe-manager`
 
-- Introduces `fm` command
+- Introduces `fm` command.
 - Serves as the entry point for the Frappe-Manager project and provides the following key functionalities:
 1. **Metadata Generation**: Generates essential metadata required for setting up a Bench environment, including benchname, admin password, and the list of Frappeverse apps to be installed.
 
