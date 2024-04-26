@@ -15,12 +15,12 @@ $ fm create [OPTIONS] BENCHNAME
 **Options**:
 
 * `-a, --apps TEXT`: FrappeVerse apps to install. App should be specified in format <appname>:<branch> or <appname>.
-* `--environment, --env [prod|dev]`: Select bench environment type.  [default: FMBenchEnvType.dev]
-* `--developer-mode [enable|disable]`: Toggle frappe developer mode.  [default: EnableDisableOptionsEnum.disable]
+* `--environment, --env [prod|dev]`: Select bench environment type.  [default: dev]
+* `--developer-mode [enable|disable]`: Toggle frappe developer mode.  [default: disable]
 * `--frappe-branch TEXT`: Specify the branch name for frappe app  [default: version-15]
 * `--template / --no-template`: Create template bench.  [default: no-template]
 * `--admin-pass TEXT`: Default Password for the standard 'Administrator' User. This will be used as the password for the Administrator User for all new bench.  [default: admin]
-* `--ssl [letsencrypt|disable]`: Enable https  [default: SUPPORTED_SSL_TYPES.none]
+* `--ssl [letsencrypt|disable]`: Enable https  [default: disable]
 * `--help`: Show this message and exit.
 
 **Notes**
