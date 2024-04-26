@@ -24,9 +24,13 @@ $ fm create [OPTIONS] BENCHNAME
 * `--help`: Show this message and exit.
 
 **Notes**
-- When `environment` is `prod` then `developer-mode` is disabled by default and admintools are disabled by default.
-- When `environment` is `dev` then `developer-mode` is enabled by default and admin tools are enabled by default.
-- Some of the frappeverse apps are prebaked in the frappe docker images:
+
+- In a `prod` environment, frappe developer-mode and Admin Tools are disabled by default.
+- In a `dev` environment, frappe developer-mode and Admin Tools are enabled by default.
+- When the `-apps` flag is utilized without specifying a `<branch>`, the behavior is as follows:
+  - If the specified app is prebaked, the prebaked version will be utilized.
+  - If the specified app is not prebaked, the default branch from the repository will be used.
+- The Frappeverse apps prebaked in the Frappe Docker images include:
   1. `erpnext` : `version-15`
   2. `hrms` : `version-15`
 
