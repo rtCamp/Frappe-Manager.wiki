@@ -1,16 +1,16 @@
 ## `fm info`
 
-Shows information about given site.
+Shows information about given bench.
 
 **Usage**:
 
 ```console
-$ fm info [OPTIONS] SITENAME
+$ fm info [OPTIONS] [BENCHNAME]
 ```
 
 **Arguments**:
 
-* `SITENAME`: Name of the site.  [required]
+* `[BENCHNAME]`: Name of the bench.
 
 **Options**:
 

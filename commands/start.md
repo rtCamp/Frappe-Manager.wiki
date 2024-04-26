@@ -1,24 +1,28 @@
 ## `fm start`
-    
-Start a site. 
+
+Start a bench.
 
 **Usage**:
 
 ```console
-$ fm start [OPTIONS] SITENAME
+$ fm start [OPTIONS] [BENCHNAME]
 ```
 
 **Arguments**:
 
-* `SITENAME`: Name of the site  [required]
+* `[BENCHNAME]`: Name of the bench.
 
 **Options**:
 
+* `-f, --force`: Force recreate bench containers
 * `--help`: Show this message and exit.
+
+**Notes**:
+This command also detect chanegs from bench_config.toml and apply it to bench.
 
 **Examples**:
 
-_Start site example_
+_Start bench example_
 ```bash
 fm start example
 ```

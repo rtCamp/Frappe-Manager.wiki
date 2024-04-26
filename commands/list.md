@@ -1,6 +1,6 @@
 ## `fm list`
 
-Lists all of the available sites. 
+Lists all of the available benches.
 
 **Usage**:
 

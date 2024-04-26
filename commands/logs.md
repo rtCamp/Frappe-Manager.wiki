@@ -1,31 +1,31 @@
 ## `fm logs`
 
-Show logs for the given site. 
+Show frappe server logs or container logs for a given bench.
 
 **Usage**:
 
 ```console
-$ fm logs [OPTIONS] SITENAME
+$ fm logs [OPTIONS] [BENCHNAME]
 ```
 
 **Arguments**:
 
-* `SITENAME`: Name of the site.  [required]
+* `[BENCHNAME]`: Name of the bench.
 
 **Options**:
 
-* `--service TEXT`: Specify Service  [default: frappe]
-* `--follow / --no-follow`: Follow logs.  [default: no-follow]
+* `--service [frappe|nginx|mariadb|redis-queue|redis-cache|redis-socketio|schedule|socketio]`: Specify compose service name to show container logs.
+* `-f, --follow`: Follow logs.
 * `--help`: Show this message and exit.
 
 **Examples**:
 
-_site example show logs of frappe container_
+_show logs of frappe container_
 ```bash
 fm logs example 
 ```
 
-_site example show logs of nginx container and follow_
+_show logs of nginx container and follow_
 ```bash
 fm logs example --follow
 ```

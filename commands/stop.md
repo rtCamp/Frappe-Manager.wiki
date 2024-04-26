@@ -1,16 +1,16 @@
 ## `fm stop`
 
-Stop a site. 
+Stop a bench.
 
 **Usage**:
 
 ```console
-$ fm stop [OPTIONS] SITENAME
+$ fm stop [OPTIONS] [BENCHNAME]
 ```
 
 **Arguments**:
 
-* `SITENAME`: Name of the site  [required]
+* `[BENCHNAME]`: Name of the bench.
 
 **Options**:
 
@@ -18,7 +18,7 @@ $ fm stop [OPTIONS] SITENAME
 
 **Examples**:
 
-_Stop site example_
+_Stop bench example_
 ```bash
 fm stop example
 ```

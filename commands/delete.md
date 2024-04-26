@@ -1,24 +1,25 @@
 ## `fm delete`
 
-Delete a site. 
+Delete a bench.
 
 **Usage**:
 
 ```console
-$ fm delete [OPTIONS] SITENAME
+$ fm delete [OPTIONS] [BENCHNAME]
 ```
 
 **Arguments**:
 
-* `SITENAME`: Name of the site  [required]
+* `[BENCHNAME]`: Name of the bench.
 
 **Options**:
 
+* `-f, --force`: Force delete bench.
 * `--help`: Show this message and exit.
 
 **Examples**:
 
-_delete a site named example_
+_delete a bench named example_
 ```bash
 fm delete example
 ```

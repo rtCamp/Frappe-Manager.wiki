@@ -1,34 +1,36 @@
 ## `fm shell`
 
-Open shell for the give site. 
+Spawn shell for the give bench.
 
 **Usage**:
 
 ```console
-$ fm shell [OPTIONS] SITENAME
+$ fm shell [OPTIONS] [BENCHNAME]
 ```
 
 **Arguments**:
 
-* `SITENAME`: Name of the site.  [required]
+* `[BENCHNAME]`: Name of the bench.
 
 **Options**:
 
 * `--user TEXT`: Connect as this user.
-* `--service TEXT`: Specify Service  [default: frappe]
+* `--service [frappe|nginx|mariadb|redis-queue|redis-cache|redis-socketio|schedule|socketio]`: Specify compose service name for which to spawn shell.  [default: BenchServicesEnum.frappe]
 * `--help`: Show this message and exit.
 
 **Examples**:
 
-_Spawn shell for site example, `frappe` user, service `frappe`__
+_Spawn shell for bench example, `frappe` user, service `frappe`__
 ```bash
 fm shell example
 ```
-_Spawn shell for site example, `root` user, service `frappe`__
+
+_Spawn shell for bench example, `root` user, service `frappe`__
 ```bash
 fm shell example --user root
 ```
-_Spawn shell for site example, `root` user, service `nginx`__
+
+_Spawn shell for bench example, `root` user, service `nginx`__
 ```bash
 fm shell example --service nginx --user root
 ```
