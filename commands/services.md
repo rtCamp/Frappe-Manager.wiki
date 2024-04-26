@@ -14,10 +14,10 @@ $ fm services [OPTIONS] COMMAND [ARGS]...
 
 **Commands**:
 
-* `restart`: Restarts global services.
-* `shell`: Open shell for the specificed global service.
-* `start`: Starts global services.
-* `stop`: Stops global services.
+* [`restart`](https://github.com/rtCamp/Frappe-Manager/wiki/services#fm-services-restart): Restarts global services.
+* [`shell`](https://github.com/rtCamp/Frappe-Manager/wiki/services#fm-services-shell): Open shell for the specificed global service.
+* [`start`](https://github.com/rtCamp/Frappe-Manager/wiki/services#fm-services-start): Starts global services.
+* [`stop`](https://github.com/rtCamp/Frappe-Manager/wiki/services#fm-services-stop): Stops global services.
 
 ### `fm services restart`
 
