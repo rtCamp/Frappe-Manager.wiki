@@ -1,6 +1,8 @@
-### `frappe-manager` Python Package
-- This package introduces `fm` command
-- This package serves as the entry point for the Frappe-Manager project and provides the following key functionalities:
+### Python Package `frappe-manager` 
+---
+
+- Introduces `fm` command
+- Serves as the entry point for the Frappe-Manager project and provides the following key functionalities:
 
 1. **Metadata Generation**: Generates essential metadata required for setting up a Bench environment, including benchname, admin password, and the list of Frappeverse apps to be installed.
 
@@ -18,14 +20,18 @@
     - `services`: Stores the Docker Compose project for services.
 
 ### Services Compose Project
+---
 
 - Located at `~/frappe/services`.
 - Manages these two services:
-  1. **global-db**: 
-    * This service serves as the central database for all benches. All bench databases are stored here.
-    * Uses `mariadb:10.6` image.
-    * The database credentials and configuration are stored in Docker secrets. 
-    * The following directories are mounted for this service:
+
+#### Services compose services
+
+-  **global-db**: 
+  * This service serves as the central database for all benches. All bench databases are stored here.
+  * Uses `mariadb:10.6` image.
+  * The database credentials and configuration are stored in Docker secrets. 
+  * The following directories are mounted for this service:
 
     | Source                | Destination       | Purpose                  |
     |-----------------------|-------------------|--------------------------|
@@ -35,10 +41,10 @@
     | `./mariadb/logs`      | `/var/log/mysql`  | Log files                |
 
 
-  2. **global-nginx-proxy**: 
-    * This service functions as a reverse proxy for all benches and exposes ports `80` and `443` to host.
-    * Uses `jwilder/nginx-proxy` image.
-    * The following directories are mounted for this service:
+- **global-nginx-proxy**: 
+  * This service functions as a reverse proxy for all benches and exposes ports `80` and `443` to host.
+  * Uses `jwilder/nginx-proxy` image.
+  * The following directories are mounted for this service:
 
     | Source                   | Destination             | Purpose                              |
     |--------------------------|-------------------------|--------------------------------------|
