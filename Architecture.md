@@ -27,7 +27,7 @@
 
 #### Services compose services
 
--  **global-db**: 
+- **global-db**
   * This service serves as the central database for all benches. All bench databases are stored here.
   * Uses `mariadb:10.6` image.
   * The database credentials and configuration are stored in Docker secrets. 
