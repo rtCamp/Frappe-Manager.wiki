@@ -1,4 +1,4 @@
-Migrations are executed following the initial invocation of `fm` after updating fm.
+Migrations are executed following the initial invocation of `fm` any fm subcommand after updating fm.
 
 ## Manual Migration Procedure
 ### `v0.11.0`
