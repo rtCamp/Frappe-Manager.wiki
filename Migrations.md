@@ -1,25 +1,28 @@
 Migrations are executed following the initial invocation of `fm` any fm subcommand after updating fm.
 
-## Manual Migration Procedure
-### `v0.11.0`
 
-1. Create a template site with the same name as the previous one.
+## Manual Migration Procedure
+When the benches have been archived then you can use the following migration guide to migrate a bench.
+
+### `v0.11.0 - v0.13.4`
+
+1. Create a template bench with the same name as the previous one.
     ```bash
     fm create frappe.localhost --template
     ```
 
-2. Replace the `workspace` directory from the previous site with the one from the new site.
-3. Verify whether the environment variables match those in the previous site `docker-compose.yml` file.
-4. Start the site.
+2. Replace the `workspace` directory from the previous bench with the one from the new bench.
+3. Verify whether the environment variables match those in the previous bench `docker-compose.yml` file.
+4. Start the bench.
     ```bash
     fm start frappe.localhost 
     ```
-Your site should now be successfully migrated.
+Your bench should now be successfully migrated.
 
 ### `v0.10.0`
-If you need to manually migrate your site, follow these steps:
+If you need to manually migrate your bench, follow these steps:
 
-1. Navigate to your site directory. For example, if you want to migrate the site `frappe.localhost` located at `~/frappe/archived/frappe.localhost`.
+1. Navigate to your bench directory. For example, if you want to migrate the bench `frappe.localhost` located at `~/frappe/archived/frappe.localhost`.
     ```bash
     cd ~/frappe/archived/frappe.localhost
     ```
@@ -36,9 +39,9 @@ If you need to manually migrate your site, follow these steps:
 
 4. Change the directory to `/workspace/frappe-bench` and run the command to take a backup.
     ```bash
-    bench --site <sitename> backup
+    bench --site <benchname> backup
     ```
-   Ensure that the backup is successfully created in the directory `/workspace/frappe-bench/sites/<sitename>/private/backup` and contains the required data.
+   Ensure that the backup is successfully created in the directory `/workspace/frappe-bench/sites/<benchname>/private/backup` and contains the required data.
 
 5. Remove all containers and volumes.
     > This command will delete MariaDB data as well. To prevent this, exclude the `-v` option from the command.
@@ -46,25 +49,25 @@ If you need to manually migrate your site, follow these steps:
     docker compose down -v
     ```
 
-6. Create a template site with the same name as the previous one.
+6. Create a template bench with the same name as the previous one.
     ```bash
     fm create frappe.localhost --template
     ```
 
-7. Replace the `workspace` directory from the previous site with the one from the new site.
+7. Replace the `workspace` directory from the previous bench with the one from the new bench.
 
-8. Start the site.
+8. Start the bench.
     ```bash
     fm start frappe.localhost 
     ```
 
-9. Retrieve the required global-db info and site db-info using the command.
+9. Retrieve the required global-db info and bench db-info using the command.
     ```bash
     fm info frappe.localhost
     ```
-   Note down the global database password (`GLOBAL_DB_PASS`), user (`GLOBAL_DB_USER`), site database user (`SITE_DB_USER`), database password (`SITE_DB_PASS`), and database name (`SITE_DB_NAME`).
+   Note down the global database password (`GLOBAL_DB_PASS`), user (`GLOBAL_DB_USER`), bench database user (`SITE_DB_USER`), database password (`SITE_DB_PASS`), and database name (`SITE_DB_NAME`).
 
-10. Open the shell of the site:
+10. Open the shell of the bench:
     ```bash
     fm shell frappe.localhost
     ```
@@ -104,9 +107,9 @@ If you need to manually migrate your site, follow these steps:
     /usr/bin/mariadb -u"$SITE_DB_USER" -p"$SITE_DB_PASS" -h'global-db' -P3306 $SITE_DB_NAME < $SITE_DB_SQL_PATH
     ```
 
-12. Restart the site.
+12. Restart the bench.
     ```bash
     bench restart
     ```
 
-Your site should now be successfully migrated.
+Your bench should now be successfully migrated.
