@@ -8,7 +8,9 @@ Main config for `fm`.
 version = "0.14.0"  # Denotes the current version of fm. 
 
 [letsencrypt]
-# The email address associated with Let's Encrypt. This is used for notifications, recovery, and is used with api_key for the Global API key of Cloudflare. For more information, see [this documentation](https://certbot-dns-cloudflare.readthedocs.io/en/stable/#certbot-cloudflare-key-ini).
+# The email address associated with Let's Encrypt.
+# This is used for notifications, recovery, and is used with api_key for the Global API key of Cloudflare.
+# For more information, see [this documentation](https://certbot-dns-cloudflare.readthedocs.io/en/stable/#certbot-cloudflare-key-ini).
 email = 'cloudflare@example.co'
 
 # Cloudflare API token for Let's Encrypt DNS01 Challenge.
@@ -41,13 +43,16 @@ environment_type = "prod"
 # Sets the SSL type to be used by the bench, in this case, "letsencrypt" for Let's Encrypt. 
 ssl_type = "letsencrypt"
 
-# Controls the HSTS (HTTP Strict Transport Security) header used by the bench. When set to "off", the HSTS header will not be included. The "max-age" value specifies the duration (in seconds) for which browsers should enforce HTTPS.  "includeSubDomains" ensures that the HSTS rule applies to all subdomains.
+# Controls the HSTS (HTTP Strict Transport Security) header used by the bench. 
+# When set to "off", the HSTS header will not be included. 
 hsts = "off" 
 
-# Specifies the preferred Certbot challenge method to be used for Let's Encrypt certificate validation. The "http01" method typically requires access to the web server while the "dns01" method leverages DNS records.
+# Specifies the preferred Certbot challenge method to be used for Let's Encrypt certificate validation. 
 preferred_challenge = "http01"
 
-# The email address associated with Let's Encrypt. This is used for notifications, recovery, and is used with `api_key` for the Global API key of Cloudflare. For more information, see [this documentation](https://certbot-dns-cloudflare.readthedocs.io/en/stable/#certbot-cloudflare-key-ini).
+# The email address associated with Let's Encrypt. 
+# This is used for notifications, recovery, and is used with `api_key` for the Global API key of Cloudflare. 
+# For more information, see [this documentation](https://certbot-dns-cloudflare.readthedocs.io/en/stable/#certbot-cloudflare-key-ini).
 email = "cloudflare@example.com" 
 
 # Cloudflare Global API Key for Let's Encrypt DNS01 Challenge. 
