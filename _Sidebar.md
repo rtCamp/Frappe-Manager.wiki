@@ -7,6 +7,8 @@
 
  ### [:repeat: Migrations ](https://github.com/rtCamp/Frappe-Manager/wiki/Migrations)
 
+ ### [:gear: Configs ](https://github.com/rtCamp/Frappe-Manager/wiki/Configs)
+
 
  ### :arrow_forward: Commands
 > - [create](https://github.com/rtCamp/Frappe-Manager/wiki/create)
