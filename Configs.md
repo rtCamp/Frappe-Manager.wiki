@@ -4,25 +4,19 @@ There are two configs that `fm` is configured with.
 
 Main config for `fm`.
 
-### Sample `fm_config.toml`
-
-```
-version = "0.14.0"
+```toml
+version = "0.14.0"  # Denotes the current version of fm. 
 
 [letsencrypt]
+# The email address associated with Let's Encrypt. This is used for notifications, recovery, and is used with api_key for the Global API key of Cloudflare. For more information, see [this documentation](https://certbot-dns-cloudflare.readthedocs.io/en/stable/#certbot-cloudflare-key-ini).
 email = 'cloudflare@example.co'
-api_key = '0123456789abcdef0123456789abcdef01234'
-api_token = '0123456789abcdef0123456789abcdef01234567'
+
+# Cloudflare API token for Let's Encrypt DNS01 Challenge.
+api_key = '0123456789abcdef0123456789abcdef01234' 
+
+# Cloudflare Global API Key for Let's Encrypt DNS01 Challenge.
+api_token = '0123456789abcdef0123456789abcdef01234567' 
 ```
-
-### Configuration parameters
-
-| Attribute Name | User Editable | Example value                              | Description                                                                                                                                                                                                                                          |
-|:--------------:|:-------------:|:------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-| `version`      | false         | "0.14.0"                                   | Denotes current version of fm.                                                                                                                                                                                                                       |
-| `email`        | true          | "cloudflare@example.com"                   | The email address associated with Let's Encrypt. This is used for notifications, recovery and used with `api_key` for Global Api key of cloudflare. More [info](https://certbot-dns-cloudflare.readthedocs.io/en/stable/#certbot-cloudflare-key-ini) |
-| `api_token`    | true          | "0123456789abcdef0123456789abcdef01234567" | Cloudflare Global API Key for Let's Encrypt DNS01 Challenge.                                                                                                                                                                                         |
-| `api_key`      | true          | "0123456789abcdef0123456789abcdef01234"    | Cloudflare API token for Let's Encrypt DNS01 Challenge.                                                                                                                                                                                              |
 
 ## `bench_config.toml`
 
@@ -30,34 +24,35 @@ api_token = '0123456789abcdef0123456789abcdef01234567'
 - The config gets created when bench is created and can be customized to enable disable specific features.
 - After editing the config user have to run command `fm start <benchname>` to sync the configuration.
 
-### Sample `bench_config.toml`
-
-```
+```toml
+# Denotes the bench name.
 name = "fm.com"
+
+# Enables Frappe developer mode for the bench.
 developer_mode = false
+
+# Enables admin tools (e.g., Mailhog and Adminer) for the bench.
 admin_tools = false
+
+# Sets the bench environment to either "prod" (production) or "dev" (development).
 environment_type = "prod"
 
 [ssl]
+# Sets the SSL type to be used by the bench, in this case, "letsencrypt" for Let's Encrypt. 
 ssl_type = "letsencrypt"
-hsts = "off"
+
+# Controls the HSTS (HTTP Strict Transport Security) header used by the bench. When set to "off", the HSTS header will not be included. The "max-age" value specifies the duration (in seconds) for which browsers should enforce HTTPS.  "includeSubDomains" ensures that the HSTS rule applies to all subdomains.
+hsts = "off" 
+
+# Specifies the preferred Certbot challenge method to be used for Let's Encrypt certificate validation. The "http01" method typically requires access to the web server while the "dns01" method leverages DNS records.
 preferred_challenge = "http01"
-email = "cloudflare@exampl.com"
-api_key = '0123456789abcdef0123456789abcdef01234'
-api_token = '0123456789abcdef0123456789abcdef01234567'
+
+# The email address associated with Let's Encrypt. This is used for notifications, recovery, and is used with `api_key` for the Global API key of Cloudflare. For more information, see [this documentation](https://certbot-dns-cloudflare.readthedocs.io/en/stable/#certbot-cloudflare-key-ini).
+email = "cloudflare@example.com" 
+
+# Cloudflare Global API Key for Let's Encrypt DNS01 Challenge. 
+api_token = "0123456789abcdef0123456789abcdef01234567"
+
+# Cloudflare API token for Let's Encrypt DNS01 Challenge.
+api_key = "0123456789abcdef0123456789abcdef01234"
 ```
-
-### Configuration parameters
-
-| Attribute Name        | User Editable | Expected Values        | Example value                                    | Description                                                                                                                                                                                                                                          |
-|:---------------------:|:-------------:|:----------------------:|:------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-| `name`                | false         | string                 | "fm.com"                                         | Denote bench name and site_name.                                                                                                                                                                                                                     |
-| `developer_mode`      | true          | boolean                | false                                            | Sets frappe developer mode.                                                                                                                                                                                                                          |
-| `admin_tools`         | true          | boolean                | false                                            | Enables admin tools(i.e mailhog and adminer) of fm.                                                                                                                                                                                                  |
-| `environment_type`    | true          | "prod"<br>or "dev"     | "dev"                                            | Sets bench environment.                                                                                                                                                                                                                              |
-| `ssl_type`            | true          | "letsencrypt"          | "letsencrypt"                                    | Sets ssl type which will be used by fm.                                                                                                                                                                                                              |
-| `hsts`                | true          | string                 | "off"<br>or "max-age=2592000; includeSubDomains" | Sets hsts value which will be used by fm. When set to 'off' then hsts header will not be included.                                                                                                                                                   |
-| `preferred_challenge` | true          | "http01"<br>or "dns01" | "http01"                                         | Certbot challenge method which will be used.                                                                                                                                                                                                         |
-| `email`               | true          | email string           | "cloudflare@example.com"                         | The email address associated with Let's Encrypt. This is used for notifications, recovery and used with `api_key` for Global Api key of cloudflare. More [info](https://certbot-dns-cloudflare.readthedocs.io/en/stable/#certbot-cloudflare-key-ini) |
-| `api_token`           | true          | string                 | "0123456789abcdef0123456789abcdef01234567"       | Cloudflare Global API Key for Let's Encrypt DNS01 Challenge.                                                                                                                                                                                         |
-| `api_key`             | true          | string                 | "0123456789abcdef0123456789abcdef01234"          | Cloudflare API token for Let's Encrypt DNS01 Challenge.                                                                                                                                                                                              |
