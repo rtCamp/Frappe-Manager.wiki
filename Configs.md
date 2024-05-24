@@ -5,7 +5,9 @@ There are two configs that `fm` is configured with.
 Main config for `fm`.
 
 ```toml
-version = "0.14.0"  # Denotes the current version of fm. 
+# Denotes the current version of fm. 
+# Should not be edited by user.
+version = "0.14.0"
 
 [letsencrypt]
 # The email address associated with Let's Encrypt.
@@ -28,6 +30,7 @@ api_token = '0123456789abcdef0123456789abcdef01234567'
 
 ```toml
 # Denotes the bench name.
+# Should not be edited by user.
 name = "fm.com"
 
 # Enables Frappe developer mode for the bench.
