@@ -45,10 +45,3 @@ fm ssl delete example.com
 ```shell
 0 0 1 * * fm ssl renew --all >> ~/frappe/logs/renew.logs
 ```
-
-
-
-
-
-Document Title
-
