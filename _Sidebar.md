@@ -9,7 +9,7 @@
 
  ### [:gear: Configs ](https://github.com/rtCamp/Frappe-Manager/wiki/Configs)
 
- ### [:lock: SSL ](https://github.com/rtCamp/Frappe-Manager/wiki/SSL.md)
+ ### [:lock: SSL ](https://github.com/rtCamp/Frappe-Manager/wiki/SSL)
 
  ### :arrow_forward: Commands
 > - [create](https://github.com/rtCamp/Frappe-Manager/wiki/create)
