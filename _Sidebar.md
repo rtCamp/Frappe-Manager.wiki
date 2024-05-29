@@ -7,7 +7,7 @@
 
  ### [:repeat: Migrations ](https://github.com/rtCamp/Frappe-Manager/wiki/Migrations)
 
- ### [:gear: Configs[WIP] ](https://github.com/rtCamp/Frappe-Manager/wiki/Configs)
+ ### [:gear: Configs ](https://github.com/rtCamp/Frappe-Manager/wiki/Configs)
 
  ### [:lock: SSL ](https://github.com/rtCamp/Frappe-Manager/wiki/SSL)
 
