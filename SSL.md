@@ -136,7 +136,7 @@ fm ssl delete example.com
 
 ## Configure Cloudflare DNS Credentials
 
-- Cloudflare credentials can be configured using two type of authentication. Please read [this](https://certbot-dns-cloudflare.readthedocs.io/en/stable/#certbot-cloudflare-key-ini) to understand `api_key` ( CloudFlare Global API Key) and `api_token` ( CloudFlare API Token) utilization and creation process requirements.
+- Cloudflare credentials can be configured using two type of authentication. Please read [this](https://certbot-dns-cloudflare.readthedocs.io/en/stable/#certbot-cloudflare-key-ini) to understand `api_key` ( **CloudFlare Global API Key** ) and `api_token` ( **CloudFlare API Token** ) utilization and creation process requirements.
 
 ### Global Credentials
 
