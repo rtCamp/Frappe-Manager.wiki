@@ -58,9 +58,9 @@ preferred_challenge = "http01"
 # For more information, see [this documentation](https://certbot-dns-cloudflare.readthedocs.io/en/stable/#certbot-cloudflare-key-ini).
 email = "cloudflare@example.com" 
 
-# Cloudflare Global API Key for Let's Encrypt DNS01 Challenge. 
+# Cloudflare API token for Let's Encrypt DNS01 Challenge.
 api_token = "0123456789abcdef0123456789abcdef01234567"
 
-# Cloudflare API token for Let's Encrypt DNS01 Challenge.
+# Cloudflare Global API Key for Let's Encrypt DNS01 Challenge. 
 api_key = "0123456789abcdef0123456789abcdef01234"
 ```
