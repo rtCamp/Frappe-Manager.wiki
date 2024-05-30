@@ -1,6 +1,6 @@
-- SSL generation with `fm` is done using certbot, which is Let's Encrypt client.
+- SSL generation with `fm` is done using Let's Encrypt client `Certbot`.
 - `fm` supported Letsencrypt challenges `DNS01` and `HTTP01`.
-- For `DNS01` challenge, `fm` supports only CloudFlare.
+- For `DNS01` challenge, `fm` only supports CloudFlare.
 
 ## How to create a bench with ssl?
 
