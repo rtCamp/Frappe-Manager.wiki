@@ -11,6 +11,8 @@
 
  ### [:lock: SSL ](https://github.com/rtCamp/Frappe-Manager/wiki/SSL)
 
+ ### [:globe_with_meridians: Environment ](https://github.com/rtCamp/Frappe-Manager/wiki/SSL)
+
  ### :arrow_forward: Commands
 > - [create](https://github.com/rtCamp/Frappe-Manager/wiki/create)
 > - [delete](https://github.com/rtCamp/Frappe-Manager/wiki/delete)
