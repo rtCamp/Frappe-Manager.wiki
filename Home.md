@@ -1,4 +1,6 @@
 Frappe-Manager (frappe-manager) is a tool that simplifies the process of creating and managing development environments for Frappe based apps.
+> [!Important] 
+> This tool is intended for use with a `non-root` user.
 
 ### Operation Insights
 
