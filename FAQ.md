@@ -26,6 +26,11 @@ All other Bench-related logs are in the `./logs` directory relative to the Bench
     ```bash
     bench get-app erpnext
     ```
+  - Then restart frappe python env dependent services using 
+    ```
+    fm restart <sitename>
+    ```
+
 ### **Install custom app**
   - Copy your custom app to `/home/<user>/frappe/sites/<site>/workspace` dir.
   - Run `fm shell <sitename>` to open the site shell.
@@ -33,6 +38,10 @@ All other Bench-related logs are in the `./logs` directory relative to the Bench
   - Install the app
     ```bash
     bench get-app /workspace/custom-app
+    ```
+  - Then restart frappe python env dependent services using 
+    ```
+    fm restart <sitename>
     ```
 
 ### **Create custom app**
