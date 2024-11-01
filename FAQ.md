@@ -1,6 +1,6 @@
 # How to
 
-## Increase upload size limit 
+## :hammer_and_wrench:  Increase upload size limit 
 
 ### Adjusting Size Limit in `global-nginx-proxy`
 
@@ -59,11 +59,11 @@ This can be done via the dashboard or by editing `site_config.json`.
 2. Add the key `"max_file_size": "104857600"` (100 MB), with the value in bytes.
 
 
-## **Restart frappe dev server**
+##  :hammer_and_wrench:  **Restart frappe dev server**
   - Open frappe container shell `fm shell <sitename>`
   - Run `bench restart`.
 
-## Logs location
+##  :hammer_and_wrench:  Logs location
 Here are the location you should check for logs.
 
 ### CLI log 
@@ -74,11 +74,11 @@ Frappe dev server log can be found at:
 - `/home/<user>/frappe/sites/<sitename>/workspace/frappe-bench/logs/web.dev.log`
 - `/home/<user>/frappe/sites/<sitename>/workspace/logs/bench-start.log` (will be deprecated)
 
-## **Check frappe dev server logs**
+##  :hammer_and_wrench:  **Check frappe dev server logs**
 To check the logs you can tail the above files or use `fm logs <sitename> --follow` this will show the logs.
 All other Bench-related logs are in the `./logs` directory relative to the Bench environment.
 
-## **Install Frappe apps**
+##  :hammer_and_wrench:  **Install Frappe apps**
   - Run `fm shell <sitename>` to open the site shell.
   - Change directory to frappe-bench.
   - Install the app e.g `erpnext`
@@ -90,7 +90,7 @@ All other Bench-related logs are in the `./logs` directory relative to the Bench
     fm restart <sitename>
     ```
 
-## **Install custom app**
+##  :hammer_and_wrench:  **Install custom app**
   - Copy your custom app to `/home/<user>/frappe/sites/<site>/workspace` dir.
   - Run `fm shell <sitename>` to open the site shell.
   - Change directory to frappe-bench.
@@ -103,21 +103,21 @@ All other Bench-related logs are in the `./logs` directory relative to the Bench
     fm restart <sitename>
     ```
 
-## **Create custom app**
+##  :hammer_and_wrench:  **Create custom app**
   - To create a custom app, use the following command in the Frappe container shell within the Bench environment:
     ```bash
     bench new-app example_app
     ```
 
-## **Run bench commands**
+##  :hammer_and_wrench:  **Run bench commands**
    - Open site shell. `fm shell <sitename>`
    - cd to frappe-bench. `cd frappe-bench`
    - You can run your bench commands here.
 
-## **Restart bench environment server**
+##  :hammer_and_wrench:  **Restart bench environment server**
   To restart the development server of Frappe which is started by using `bench start`, you can use the command `bench restart` in the frappe container.
 
-## **VSCode Integration**
+##  :hammer_and_wrench:  **VSCode Integration**
   The `fm code <sitename>` command opens VSCode and attaches it to the container. This enables full-featured IDE development. Default extensions are provided, and additional extensions can be installed using the `--extension/-e` flag.
 
 ### **Run bench commands in vscode**
@@ -126,12 +126,12 @@ All other Bench-related logs are in the `./logs` directory relative to the Bench
 ### **Restart frappe dev server in vscode**
   Run `bench restart` in vscode terminal.
 
-## **Develop apps utilizing Google API**
+##  :hammer_and_wrench:  **Develop apps utilizing Google API**
   - Subdomains of `localhost`, like `example.localhost`, are not supported as a redirect URI in Google Cloud. To fix this issue:
     - Use `localhost` as the redirect URI in Google Cloud.
     - Run `ln -sfn <replace-with-current-sitename.localhost> localhost` in the `sites` directory relative to the root of the Bench environment.
 
-## **`fm create <sitename>` command fails**
+##  :hammer_and_wrench:  **`fm create <sitename>` command fails**
   - First delete the site or it will not run. `fm delete <sitename>`
   - Now follow this checklist for error and solution.
 
@@ -142,7 +142,7 @@ All other Bench-related logs are in the `./logs` directory relative to the Bench
 <br>OR
        - Generate a new PAT, use it for re-login into ghcr.io, and then rerun fm command.
 
-## **Does it work on WSL**
+##  :hammer_and_wrench:  **Does it work on WSL**
   - Yes. We tested it locally on our WSL setup and it works fine.
     - After creating a site, add your site to the hosts file in your windows. Go to `C:\Windows\System32\drivers\etc\hosts` and add `127.0.0.1 <sitename>.localhost` at the end of the file. This will allow you to access the site locally in your windows machine
     - You need to have admin access to edit this file. And also open the file editor [say notepad] in admin mode (Run as administrator).
