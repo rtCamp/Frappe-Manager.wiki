@@ -40,7 +40,7 @@ fm code example -e vscodevim.vim
 
 _Sync Vscode Debugger configuration_
 ```bash
-fm code example -d vscodevim.vim
+fm code example -d
 ```
 
 **Reference**:
