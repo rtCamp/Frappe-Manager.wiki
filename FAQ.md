@@ -1,6 +1,7 @@
 # Frequently Asked Questions
 
-Welcome to the Frappe Manager FAQ. Select a topic below to learn more:
+This section provides solutions to common questions about Frappe Manager.
+Choose a topic from the list below to find detailed instructions and troubleshooting guides:
 
 - [How to Increase Upload Size Limit](faq/upload-size-limit.md)
 - [How to Restart Frappe Dev Server](faq/restart-dev-server.md)
