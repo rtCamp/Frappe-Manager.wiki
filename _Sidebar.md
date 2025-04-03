@@ -29,14 +29,14 @@
 > - [update](https://github.com/rtCamp/Frappe-Manager/wiki/update)
 
  ### :question: FAQ Topics
-> - [Upload Size Limit](faq/upload-size-limit.md)
-> - [Restart Dev Server](faq/restart-dev-server.md)
-> - [Logs Location](faq/logs-location.md)
-> - [App Management](faq/app-management.md)
-> - [Run Bench Commands](faq/run-bench-commands.md)
-> - [VSCode Integration](faq/vscode-integration.md)
-> - [Google API Development](faq/google-api-development.md)
-> - [Create Command Issues](faq/create-command-fails.md)
-> - [WSL Support](faq/wsl-support.md)
+> - [Upload Size Limit](https://github.com/rtCamp/Frappe-Manager/wiki/faq/upload-size-limit)
+> - [Restart Dev Server](https://github.com/rtCamp/Frappe-Manager/wiki/faq/restart-dev-server)
+> - [Logs Location](https://github.com/rtCamp/Frappe-Manager/wiki/faq/logs-location)
+> - [App Management](https://github.com/rtCamp/Frappe-Manager/wiki/faq/app-management)
+> - [Run Bench Commands](https://github.com/rtCamp/Frappe-Manager/wiki/faq/run-bench-commands)
+> - [VSCode Integration](https://github.com/rtCamp/Frappe-Manager/wiki/faq/vscode-integration)
+> - [Google API Development](https://github.com/rtCamp/Frappe-Manager/wiki/faq/google-api-development)
+> - [Create Command Issues](https://github.com/rtCamp/Frappe-Manager/wiki/faq/create-command-fails)
+> - [WSL Support](https://github.com/rtCamp/Frappe-Manager/wiki/faq/wsl-support)
 
  ### [:beach_umbrella: FAQ Overview](https://github.com/rtCamp/Frappe-Manager/wiki/FAQ)
