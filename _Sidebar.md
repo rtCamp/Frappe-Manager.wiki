@@ -28,4 +28,15 @@
 > - [stop](https://github.com/rtCamp/Frappe-Manager/wiki/stop)
 > - [update](https://github.com/rtCamp/Frappe-Manager/wiki/update)
 
- ### [:beach_umbrella: FAQ](https://github.com/rtCamp/Frappe-Manager/wiki/FAQ)
+ ### :question: FAQ Topics
+> - [Upload Size Limit](faq/upload-size-limit.md)
+> - [Restart Dev Server](faq/restart-dev-server.md)
+> - [Logs Location](faq/logs-location.md)
+> - [App Management](faq/app-management.md)
+> - [Run Bench Commands](faq/run-bench-commands.md)
+> - [VSCode Integration](faq/vscode-integration.md)
+> - [Google API Development](faq/google-api-development.md)
+> - [Create Command Issues](faq/create-command-fails.md)
+> - [WSL Support](faq/wsl-support.md)
+
+ ### [:beach_umbrella: FAQ Overview](https://github.com/rtCamp/Frappe-Manager/wiki/FAQ)
