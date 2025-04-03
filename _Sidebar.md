@@ -13,7 +13,7 @@
 
  ### [:globe_with_meridians: Environment ](https://github.com/rtCamp/Frappe-Manager/wiki/Environments)
 
- ### :arrow_forward: Commands
+ ### [:arrow_forward: Commands](https://github.com/rtCamp/frappe-manager/wiki#commands)
 > - [create](https://github.com/rtCamp/Frappe-Manager/wiki/create)
 > - [delete](https://github.com/rtCamp/Frappe-Manager/wiki/delete)
 > - [code](https://github.com/rtCamp/Frappe-Manager/wiki/code)
@@ -28,7 +28,7 @@
 > - [stop](https://github.com/rtCamp/Frappe-Manager/wiki/stop)
 > - [update](https://github.com/rtCamp/Frappe-Manager/wiki/update)
 
- ### :question: FAQ Topics
+ ### [:question: FAQ Topics ](https://github.com/rtCamp/Frappe-Manager/wiki/FAQ)
 > - [Upload Size Limit](https://github.com/rtCamp/Frappe-Manager/wiki/upload-size-limit)
 > - [Restart Frappe Server](https://github.com/rtCamp/Frappe-Manager/wiki/restart-server)
 > - [Logs Location](https://github.com/rtCamp/Frappe-Manager/wiki/logs-location)
