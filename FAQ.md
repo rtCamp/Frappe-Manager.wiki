@@ -4,7 +4,7 @@ This section provides solutions to common questions about Frappe Manager.
 Choose a topic from the list below to find detailed instructions and troubleshooting guides:
 
 - [How to Increase Upload Size Limit](https://github.com/rtCamp/Frappe-Manager/wiki/upload-size-limit)
-- [How to Restart Frappe Dev Server](https://github.com/rtCamp/Frappe-Manager/wiki/restart-dev-server)
+- [How to Restart Frappe Server](https://github.com/rtCamp/Frappe-Manager/wiki/restart-server)
 - [Where to Find Logs](https://github.com/rtCamp/Frappe-Manager/wiki/logs-location)
 - [App Management Guide](https://github.com/rtCamp/Frappe-Manager/wiki/app-management)
 - [How to Run Bench Commands](https://github.com/rtCamp/Frappe-Manager/wiki/run-bench-commands)

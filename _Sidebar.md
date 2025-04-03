@@ -30,7 +30,7 @@
 
  ### :question: FAQ Topics
 > - [Upload Size Limit](https://github.com/rtCamp/Frappe-Manager/wiki/upload-size-limit)
-> - [Restart Dev Server](https://github.com/rtCamp/Frappe-Manager/wiki/restart-dev-server)
+> - [Restart Frappe Server](https://github.com/rtCamp/Frappe-Manager/wiki/restart-server)
 > - [Logs Location](https://github.com/rtCamp/Frappe-Manager/wiki/logs-location)
 > - [App Management](https://github.com/rtCamp/Frappe-Manager/wiki/app-management)
 > - [Run Bench Commands](https://github.com/rtCamp/Frappe-Manager/wiki/run-bench-commands)
