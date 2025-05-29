@@ -17,7 +17,7 @@ FLUSH PRIVILEGES;
 
 ## Migrating from Internal to External Database
 
-### 1. Backup Internal Database (Optional)
+### 1. Backup Internal Database
 First backup your site while it's still using the internal database:
 ```bash
 fm shell <sitename>
@@ -56,6 +56,13 @@ bench restart
 ```bash
 fm shell <sitename>
 bench --site <sitename> restore <backup-file>
+```
+
+### If you don't want any data then after changing the db
+
+```bash
+fm shell <sitename>
+bench --site <sitename> reset
 ```
 
 ## Important Notes
