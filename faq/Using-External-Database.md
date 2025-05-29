@@ -1,5 +1,3 @@
-# Using External Database 
-
 By default, FM uses its `global-db` service as the central database for all benches. However, you can configure FM to use an external database.
 
 ## Database User Requirements
