@@ -30,7 +30,7 @@
 
  ### [:question: FAQ Topics ](https://github.com/rtCamp/Frappe-Manager/wiki/FAQ)
 
-> - [Using External Database](https://github.com/rtCamp/Frappe-Manager/wiki/using-external-db)
+> - [Using External Database](https://github.com/rtCamp/Frappe-Manager/wiki/use-external-db)
 > - [Upload Size Limit](https://github.com/rtCamp/Frappe-Manager/wiki/upload-size-limit)
 > - [Restart Frappe Server](https://github.com/rtCamp/Frappe-Manager/wiki/restart-server)
 > - [Logs Location](https://github.com/rtCamp/Frappe-Manager/wiki/logs-location)

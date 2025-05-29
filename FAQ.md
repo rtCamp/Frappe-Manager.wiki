@@ -3,7 +3,7 @@
 This section provides solutions to common questions about Frappe Manager.
 Choose a topic from the list below to find detailed instructions and troubleshooting guides:
 
-- [Using External Database](https://github.com/rtCamp/Frappe-Manager/wiki/using-external-db)
+- [Using External Database](https://github.com/rtCamp/Frappe-Manager/wiki/use-external-db)
 - [How to Increase Upload Size Limit](https://github.com/rtCamp/Frappe-Manager/wiki/upload-size-limit)
 - [How to Restart Frappe Server](https://github.com/rtCamp/Frappe-Manager/wiki/restart-server)
 - [Where to Find Logs](https://github.com/rtCamp/Frappe-Manager/wiki/logs-location)
