@@ -34,7 +34,7 @@ Edit the file located at `~/frappe/sites/<bench name>/configs/nginx/conf.d/defau
 client_max_body_size 100m;
 ```
 
-**After making the above changes, restart `global-nginx-proxy` using the following command**
+**After making the above changes, restart bench's `nginx-proxy` using the following command**
 
 ```sh
 fm start <bench name> -f
