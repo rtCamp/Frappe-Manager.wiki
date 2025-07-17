@@ -14,7 +14,7 @@ client_max_body_size 100m;
 
 ### Site-Specific Configuration
 
-For a specific site, such as `example.com`, create a file named `example.com_location` (the name can be anything) in the `~/frappe/services/nginx-proxy/vhostd` directory with the following content:
+For a specific site, such as `example.com`, create a file named `example.com_location` in the `~/frappe/services/nginx-proxy/vhostd` directory with the following content:
 
 ```nginx
 client_max_body_size 100m;
