@@ -7,6 +7,8 @@
 
  ### [:repeat: Migrations ](https://github.com/rtCamp/Frappe-Manager/wiki/Migrations)
 
+ ### [:hammer_and_wrench: Workers ](https://github.com/rtCamp/Frappe-Manager/wiki/Workers)
+
  ### [:gear: Configs ](https://github.com/rtCamp/Frappe-Manager/wiki/Configs)
 
  ### [:lock: SSL ](https://github.com/rtCamp/Frappe-Manager/wiki/SSL)

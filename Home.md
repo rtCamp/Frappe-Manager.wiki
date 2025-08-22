@@ -1,25 +1,21 @@
-Frappe-Manager (frappe-manager) is a tool that simplifies the process of creating and managing development environments for Frappe based apps.
-> [!Important] 
-> This tool is intended for use with a `non-root` user.
+**Frappe-Manager** (`frappe-manager`) is a tool designed to simplify the creation and management of development environments for Frappe-based applications.
 
-> [!Important] 
-> If you update non-editable packages in Frappe's Python environment, use the `fm restart <benchname>` command to restart the related container services, if not you may encounter `ModuleNotFoundError: No module named 'module_name'` error in logs.
+## Operation Insights
 
-### Operation Insights
-
-- If you have created site named `example` then it's url will be http://example.localhost.
-- If you've created a site named `example.com` but haven't set up a corresponding DNS entry, accessing the site will require adding a mapping to /etc/hosts.
-- `frappe-manager` overrides the `bench restart` subcommand of `bench`. It adds functionality to restart the bench development server within bench environment.
+- This tool is intended for use with a `non-root` user.
+- If you create a site named `example`, its URL will be [http://example.localhost](http://example.localhost).
+- If you create a site named `example.com` but haven't set up a corresponding DNS entry, you will need to add a mapping to `/etc/hosts` to access the site.
+- If you update non-editable packages in Frappe's Python environment, use the `bench restart`/`fmx restart` in `fm shell <benchname>` command to restart the related container services, if not you may encounter `ModuleNotFoundError: No module named 'module_name'` error in logs.
+- `frappe-manager` overrides the `bench restart` subcommand of `bench`, adding functionality to restart the bench development server within the bench environment.
 
 
+## `frappe-manager` package provides the following commands as the main interface for interacting with your development environments.
 
-> `frappe-manager` provides these commands as main interface to interact with this project via `fm` cli
-
-## `fm`
+### `fm`
 
 Frappe-Manager for creating frappe development environments.
 
-### **Usage**:
+#### **Usage**:
 
 ```console
 $ fm [OPTIONS] COMMAND [ARGS]...
@@ -48,5 +44,38 @@ $ fm [OPTIONS] COMMAND [ARGS]...
 * [`start`](https://github.com/rtCamp/Frappe-Manager/wiki/start): Start a bench.
 * [`stop`](https://github.com/rtCamp/Frappe-Manager/wiki/stop): Stop a bench.
 * [`update`](https://github.com/rtCamp/Frappe-Manager/wiki/update): Update bench.
+
+
+### `fmx` CLI (Service Management Inside the Container)
+
+Interact with supervisord instances managed by Frappe Manager.
+
+Provides commands to stop, start, restart, and check the status of background services (like Frappe, Workers, Scheduler) running within the Frappe Manager Docker environment.
+
+To access it, use:
+
+```console
+fm shell <benchname>
+
+fmx --help (inside container)
+```
+
+#### **Usage**:
+
+```console
+$ fmx [OPTIONS] COMMAND [ARGS]...
+```
+
+#### **Commands**:
+- `restart`: Restart Frappe services safely (with options for worker coordination and migrations)
+- `start`: Start services or specific processes.
+- `status`: Check the status of services.
+- `stop`: Stop services or specific processes.
+
+**Note:**  
+- Once inside the container shell, you can use `fmx` to manage internal frappe services
+- The `fmx` CLI is only available **only inside the container**, basically after using `fm shell <benchname>`.
+
+For more details on safe restarts and migrations, see [Workers.md](./Workers.md).
 
 #### Have questions? Check out our [FAQ section](https://github.com/rtCamp/Frappe-Manager/wiki/FAQ) for quick answers.
