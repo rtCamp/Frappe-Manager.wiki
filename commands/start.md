@@ -2,28 +2,62 @@
 
 Start a bench.
 
+Starts all containers for the specified bench. Use --force to recreate containers.
+Various --reconfigure options allow syncing configuration changes without full restart.
+Use --sync-config to apply bench config changes, --reconfigure-supervisor for process management,
+and --reconfigure-workers to update worker configurations.
+
 **Usage**:
 
 ```console
-$ fm start [OPTIONS] [BENCHNAME]
+$ fm start BENCHNAME [OPTIONS]
 ```
 
 **Arguments**:
 
-* `[BENCHNAME]`: Name of the bench.
+* `BENCHNAME`: Name of the bench.
 
 **Options**:
 
-* `-f, --force`: Force recreate bench containers
-* `--help`: Show this message and exit.
+* `-f, --force`: Recreate containers
+* `--sync-config`: Sync config changes
+* `--reconfigure-supervisor`: Reconfigure supervisor
+* `--reconfigure-common-site-config`: Reconfigure site config
+* `--reconfigure-workers`: Reconfigure workers
+* `--include-default-workers`: Include default workers
+* `--include-custom-workers`: Include custom workers
+* `--sync-dev-packages`: Sync dev packages
 
-**Notes**:
-This command also detect chanegs from bench_config.toml and apply it to bench.
 
 **Examples**:
 
-_Start bench example_
+_Start bench containers_
 ```bash
-fm start example
+fm start mybench
+```
+
+_Force recreate containers_
+```bash
+fm start mybench --force
+```
+
+_Start and sync config changes_
+```bash
+fm start mybench --sync-config
+```
+
+_Start and reconfigure workers_
+```bash
+fm start mybench --reconfigure-workers
+```
+
+_Start with supervisor reconfiguration_
+```bash
+fm start mybench --reconfigure-supervisor
+```
+
+_Start and sync dev packages_
+```bash
+fm start mybench --sync-dev-packages
 ```
 

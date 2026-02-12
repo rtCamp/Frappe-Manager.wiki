@@ -1,37 +1,102 @@
 ## `fm shell`
 
-Spawn shell for the give bench.
+Spawn shell for the bench or execute a command.
+
+Supports multiple input modes:
+- Interactive shell (no input)
+- Command execution (-c flag)
+- Heredoc/piped commands (stdin)
+- Passthrough args (-- syntax)
+
+The --bench-console flag provides three modes:
+- Interactive: Opens IPython console with Frappe context (no -c or piped input)
+- Script: Executes piped Python code (stdin)
+- Inline: Executes -c command directly
+
+In interactive mode, provides full terminal support.
+Exit code from executed commands is preserved.
 
 **Usage**:
 
 ```console
-$ fm shell [OPTIONS] [BENCHNAME]
+$ fm shell BENCHNAME [OPTIONS]
 ```
 
 **Arguments**:
 
-* `[BENCHNAME]`: Name of the bench.
+* `BENCHNAME`: Name of the bench.
 
 **Options**:
 
-* `--user TEXT`: Connect as this user.
-* `--service [frappe|nginx|mariadb|redis-queue|redis-cache|redis-socketio|schedule|socketio]`: Specify compose service name for which to spawn shell.  [default: BenchServicesEnum.frappe]
-* `--help`: Show this message and exit.
+* `--command`: Execute command and exit  [default: -c]
+* `--user`: User to connect as
+* `--service`: Service to connect to
+* `--shell-path`: Shell path (e.g., /bin/bash, /bin/sh)
+* `--run`: Use 'docker compose run --rm'
+* `--bench-console`: Open bench console with Frappe context (interactive IPython or execute code via -c/stdin)
+* `--site`: Site name for bench console (defaults to benchname if not specified)
+
 
 **Examples**:
 
-_Spawn shell for bench example, `frappe` user, service `frappe`__
+_Open interactive shell as frappe user_
 ```bash
-fm shell example
+fm shell mybench
 ```
 
-_Spawn shell for bench example, `root` user, service `frappe`__
+_Open shell as root user_
 ```bash
-fm shell example --user root
+fm shell mybench --user root
 ```
 
-_Spawn shell for bench example, `root` user, service `nginx`__
+_Execute single command_
 ```bash
-fm shell example --service nginx --user root
+fm shell mybench -c "bench --version"
+```
+
+_Execute commands from heredoc_
+```bash
+fm shell mybench <<'EOF'
+ls -la
+bench --version
+EOF
+```
+
+_Open shell in nginx container_
+```bash
+fm shell mybench --service nginx --user nginx
+```
+
+_Run command with passthrough syntax_
+```bash
+fm shell mybench -- bench migrate
+```
+
+_Open interactive bench console with IPython_
+```bash
+fm shell mybench --bench-console
+```
+
+_Open bench console for specific site_
+```bash
+fm shell mybench --bench-console --site mysite.localhost
+```
+
+_Execute Python code in Frappe context_
+```bash
+fm shell mybench --bench-console -c "import frappe; print(frappe.__version__)"
+```
+
+_Execute Python script from heredoc in Frappe context_
+```bash
+fm shell mybench --bench-console <<'EOF'
+import frappe
+print(frappe.__version__)
+EOF
+```
+
+_Execute Python script file in Frappe context_
+```bash
+fm shell mybench --bench-console < script.py
 ```
 
