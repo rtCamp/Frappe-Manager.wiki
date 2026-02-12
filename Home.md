@@ -31,19 +31,24 @@ $ fm [OPTIONS] COMMAND [ARGS]...
 
 #### **Commands**:
 
-* [`create`](https://github.com/rtCamp/Frappe-Manager/wiki/create): Create a new bench.
-* [`delete`](https://github.com/rtCamp/Frappe-Manager/wiki/delete): Delete a bench.
 * [`code`](https://github.com/rtCamp/Frappe-Manager/wiki/code): Open bench in vscode.
-* [`list`](https://github.com/rtCamp/Frappe-Manager/wiki/list): Lists all of the available benches.
-* [`info`](https://github.com/rtCamp/Frappe-Manager/wiki/info): Shows information about given bench.
-* [`logs`](https://github.com/rtCamp/Frappe-Manager/wiki/logs): Show frappe server logs or container logs for a given bench.
-* [`self`](https://github.com/rtCamp/Frappe-Manager/wiki/self): Perform operations related to the fm itself.
-* [`services`](https://github.com/rtCamp/Frappe-Manager/wiki/services): Handle global services.
-* [`shell`](https://github.com/rtCamp/Frappe-Manager/wiki/shell): Spawn shell for the give bench.
-* [`ssl`](https://github.com/rtCamp/Frappe-Manager/wiki/ssl): Perform operations related to ssl.
+* [`create`](https://github.com/rtCamp/Frappe-Manager/wiki/create): Create a new bench with apps
+* [`delete`](https://github.com/rtCamp/Frappe-Manager/wiki/delete): Delete a bench and optionally its database from global-db service.
+* [`info`](https://github.com/rtCamp/Frappe-Manager/wiki/info): Show bench information and configuration
+* [`list`](https://github.com/rtCamp/Frappe-Manager/wiki/list): List all benches.
+* [`logs`](https://github.com/rtCamp/Frappe-Manager/wiki/logs): Show bench logs (server or container)
+* [`migrate`](https://github.com/rtCamp/Frappe-Manager/wiki/migrate): Migrate Frappe Manager to current version.
+* [`ngrok`](https://github.com/rtCamp/Frappe-Manager/wiki/ngrok): Create ngrok tunnel for bench
+* [`reset`](https://github.com/rtCamp/Frappe-Manager/wiki/reset): Drop database and reinstall all apps
+* [`restart`](https://github.com/rtCamp/Frappe-Manager/wiki/restart): Restart bench services (web, workers, redis, nginx)
+* [`shell`](https://github.com/rtCamp/Frappe-Manager/wiki/shell): Spawn shell for the bench or execute a command.
 * [`start`](https://github.com/rtCamp/Frappe-Manager/wiki/start): Start a bench.
 * [`stop`](https://github.com/rtCamp/Frappe-Manager/wiki/stop): Stop a bench.
-* [`update`](https://github.com/rtCamp/Frappe-Manager/wiki/update): Update bench.
+* [`update`](https://github.com/rtCamp/Frappe-Manager/wiki/update): Update bench configuration and settings
+* [`self`](https://github.com/rtCamp/Frappe-Manager/wiki/self): Self commands.
+* [`services`](https://github.com/rtCamp/Frappe-Manager/wiki/services): Services commands.
+* [`ssl`](https://github.com/rtCamp/Frappe-Manager/wiki/ssl): Ssl commands.
+
 
 
 ### `fmx` CLI (Service Management Inside the Container)
