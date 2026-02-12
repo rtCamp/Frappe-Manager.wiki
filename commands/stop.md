@@ -5,21 +5,18 @@ Stop a bench.
 **Usage**:
 
 ```console
-$ fm stop [OPTIONS] [BENCHNAME]
+$ fm stop BENCHNAME
 ```
 
 **Arguments**:
 
-* `[BENCHNAME]`: Name of the bench.
+* `BENCHNAME`: Name of the bench.
 
-**Options**:
-
-* `--help`: Show this message and exit.
 
 **Examples**:
 
-_Stop bench example_
+_Stop bench containers_
 ```bash
-fm stop example
+fm stop mybench
 ```
 

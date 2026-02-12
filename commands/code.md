@@ -5,43 +5,46 @@ Open bench in vscode.
 **Usage**:
 
 ```console
-$ fm code [OPTIONS] [BENCHNAME]
+$ fm code BENCHNAME [OPTIONS]
 ```
 
 **Arguments**:
 
-* `[BENCHNAME]`: Name of the bench.
+* `BENCHNAME`: Name of the bench.
 
 **Options**:
 
-* `--user TEXT`: Connect as this user.  [default: frappe]
-* `-e, --extension TEXT`: List of extensions to install in vscode at startup.Provide extension id eg: ms-python.python
-* `-f, --force-start`: Force start the bench before attaching to container.
-* `-d, --debugger`: Sync vscode debugger configuration.
-* `-w, --work-dir TEXT`: Set working directory in vscode.  [default: /workspace/frappe-bench]
-* `--help`: Show this message and exit.
+* `--user`: User to connect as
+* `-e, --extension`: VSCode extensions to install (e.g., ms-python.python)
+* `-f, --force-start`: Start bench before opening VSCode
+* `-d, --debugger`: Setup debugger config
+* `-w, --work-dir`: Working directory in VSCode
+
 
 **Examples**:
 
-_Open the bench `example` in VSCode_
+_Open bench in VSCode_
 ```bash
-fm code example
+fm code mybench
 ```
 
-_Open the bench `example` with force start_
+_Open bench with debugger config_
 ```bash
-fm code example -f
+fm code mybench --debugger
 ```
 
-_Add custom extension other than default_
+_Force start bench before opening_
 ```bash
-fm code example -e vscodevim.vim
+fm code mybench --force-start
 ```
 
-_Sync Vscode Debugger configuration_
+_Add custom VSCode extension_
 ```bash
-fm code example -d
+fm code mybench --extension vscodevim.vim
 ```
 
-**Reference**:
-- https://github.com/rtCamp/Frappe-Manager/issues/9
+_Open with custom working directory_
+```bash
+fm code mybench --work-dir /workspace
+```
+

@@ -1,32 +1,42 @@
 ## `fm logs`
 
-Show frappe server logs or container logs for a given bench.
+Show bench logs (server or container)
 
 **Usage**:
 
 ```console
-$ fm logs [OPTIONS] [BENCHNAME]
+$ fm logs BENCHNAME [OPTIONS]
 ```
 
 **Arguments**:
 
-* `[BENCHNAME]`: Name of the bench.
+* `BENCHNAME`: Name of the bench.
 
 **Options**:
 
-* `--service [frappe|nginx|mariadb|redis-queue|redis-cache|redis-socketio|schedule|socketio]`: Specify compose service name to show container logs.
-* `-f, --follow`: Follow logs.
-* `--help`: Show this message and exit.
+* `--service`: Service name (frappe, nginx, redis-cache, etc.)
+* `-f, --follow`: Follow logs in real-time
+
 
 **Examples**:
 
-_show logs of frappe container_
+_Show frappe server logs_
 ```bash
-fm logs example 
+fm logs mybench
 ```
 
-_show logs of nginx container and follow_
+_Follow logs in real-time_
 ```bash
-fm logs example --follow
+fm logs mybench -f
+```
+
+_Show nginx container logs_
+```bash
+fm logs mybench --service nginx -f
+```
+
+_Show redis logs_
+```bash
+fm logs mybench --service redis-cache
 ```
 

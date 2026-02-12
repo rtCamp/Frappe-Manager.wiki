@@ -1,63 +1,66 @@
 ## `fm create`
 
-Create a new bench.
+Create a new bench with apps
 
 **Usage**:
 
 ```console
-$ fm create [OPTIONS] BENCHNAME
+$ fm create BENCHNAME [OPTIONS]
 ```
 
 **Arguments**:
 
-* `BENCHNAME`: Name of the bench  [required]
+* `BENCHNAME`: Bench name  [required]
 
 **Options**:
 
-* `-a, --apps TEXT`: FrappeVerse apps to install. App should be specified in format <appname>:<branch> or <appname>.
-* `--environment, --env [prod|dev]`: Select bench environment type.  [default: dev]
-* `--developer-mode [enable|disable]`: Toggle frappe developer mode.  [default: disable]
-* `--frappe-branch TEXT`: Specify the branch name for frappe app  [default: version-15]
-* `--template / --no-template`: Create template bench.  [default: no-template]
-* `--admin-pass TEXT`: Default Password for the standard 'Administrator' User. This will be used as the password for the Administrator User for all new bench.  [default: admin]
-* `--ssl [letsencrypt|disable]`: Enable https  [default: disable]
-* `--help`: Show this message and exit.
+* `-a, --apps`: Apps to install. Format: appname:branch or appname (e.g., erpnext:version-15)
+* `-e, --environment`: Environment type (dev or prod)
+* `--developer-mode`: Enable/disable developer mode
+* `--template`: Create as template bench
+* `--admin-pass`: Administrator password
+* `--alias-domains`: Alias domains (comma-separated). Use 'fm ssl add' for SSL.
+* `-t, --github-token`: GitHub token for private repos (or use GITHUB_TOKEN env var)
+* `--python`: Python version (e.g., '3.11'). Auto-detected by default.
+* `--node`: Node version (e.g., '18', '20'). Auto-detected by default.
+* `--restart`: Docker restart policy. Defaults to 'no' (dev) or 'unless-stopped' (prod).
+* `--allow-domain-conflicts`: Skip domain uniqueness validation (not recommended). Allows creating benches with duplicate domains.
 
-**Notes**
-
-- In a `prod` environment, frappe developer-mode and Admin Tools are disabled by default.
-- In a `dev` environment, frappe developer-mode and Admin Tools are enabled by default.
-- When the `-apps` flag is utilized without specifying a `<branch>`, the behavior is as follows:
-  - If the specified app is prebaked, the prebaked version will be utilized.
-  - If the specified app is not prebaked, the default branch from the repository will be used.
-- Frappeverse apps are prebaked in the Frappe Docker images includes:
-    - `frappe` : `version-15`
-    - `erpnext` : `version-15`
-    - `hrms` : `version-15`
 
 **Examples**:
 
-_create example.localhost bench with only frappe, version -> version-15_
+_Create bench with frappe only_
 ```bash
-fm create example
+fm create mybench
 ```
 
-_create example.localhost bench with only frappe, version -> develop_
+_Create bench with erpnext and hrms_
 ```bash
-fm create example --frappe-branch develop
+fm create mybench --apps erpnext --apps hrms
 ```
 
-_create example.localhost bench with frappe, erpnext and hrms, version -> version-15_
+_Create production bench_
 ```bash
-fm create example --apps erpnext --apps hrms
+fm create mybench -e prod
 ```
 
-_create example.localhost bench with frappe, erpnext and hrms, version -> version-15_
+_Create bench with specific branch_
 ```bash
-fm create example --apps erpnext:version-15 --apps hrms:version-15
+fm create mybench --apps erpnext:version-14
 ```
 
-_create example.com bench with frappe, erpnext and hrms, version -> version-15, env -> prod and ssl -> letsencrypt_
+_Create bench with private app_
 ```bash
-fm create example --apps erpnext --apps hrms --env prod --ssl letsencrypt
+fm create mybench --apps myorg/private-app --github-token ghp_xxx
 ```
+
+_Create bench with custom Python/Node versions_
+```bash
+fm create mybench --python 3.11 --node 20
+```
+
+_Create bench with alias domains_
+```bash
+fm create mybench --alias-domains www.example.com,api.example.com
+```
+

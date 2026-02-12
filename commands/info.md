@@ -1,26 +1,22 @@
 ## `fm info`
 
-Shows information about given bench.
+Show bench information and configuration
 
 **Usage**:
 
 ```console
-$ fm info [OPTIONS] [BENCHNAME]
+$ fm info BENCHNAME
 ```
 
 **Arguments**:
 
-* `[BENCHNAME]`: Name of the bench.
+* `BENCHNAME`: Name of the bench.
 
-**Options**:
-
-* `--help`: Show this message and exit.
 
 **Examples**:
 
-_Show information about the site named **example**_
+_Show bench details and configuration_
 ```bash
-fm info example
+fm info mybench
 ```
-
 
