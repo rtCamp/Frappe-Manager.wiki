@@ -4,7 +4,7 @@ Start a bench.
 
 Starts all containers for the specified bench. Use --force to recreate containers.
 Various --reconfigure options allow syncing configuration changes without full restart.
-Use --sync-config to apply bench config changes, --reconfigure-supervisor for process management,
+Use --reconfigure-supervisor for process management,
 and --reconfigure-workers to update worker configurations.
 
 **Usage**:
@@ -20,7 +20,6 @@ $ fm start BENCHNAME [OPTIONS]
 **Options**:
 
 * `-f, --force`: Recreate containers
-* `--sync-config`: Sync config changes
 * `--reconfigure-supervisor`: Reconfigure supervisor
 * `--reconfigure-common-site-config`: Reconfigure site config
 * `--reconfigure-workers`: Reconfigure workers
@@ -39,11 +38,6 @@ fm start mybench
 _Force recreate containers_
 ```bash
 fm start mybench --force
-```
-
-_Start and sync config changes_
-```bash
-fm start mybench --sync-config
 ```
 
 _Start and reconfigure workers_
