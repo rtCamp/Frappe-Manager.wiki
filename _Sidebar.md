@@ -15,7 +15,7 @@
 
  ### [:globe_with_meridians: Environment ](https://github.com/rtCamp/Frappe-Manager/wiki/Environments)
 
-   ### [:arrow_forward: Commands](https://github.com/rtCamp/frappe-manager/wiki#commands)
+    ### [:arrow_forward: Commands](https://github.com/rtCamp/frappe-manager/wiki#commands)
 > - [code](https://github.com/rtCamp/Frappe-Manager/wiki/code)
 > - [create](https://github.com/rtCamp/Frappe-Manager/wiki/create)
 > - [delete](https://github.com/rtCamp/Frappe-Manager/wiki/delete)
